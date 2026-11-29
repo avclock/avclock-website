@@ -1,0 +1,67 @@
+{
+  "slug": "winter-fuel-farm-checks",
+  "title": "Fuel Farm Checks in Winter",
+  "description": "What changes about the fuel farm walk in winter: ice at sumps and valves, snow on vents and signs, footing, emergency shutoffs, and correcting cold readings to 60°F.",
+  "date": "2026-11-29",
+  "eyebrow": "FUEL QC &middot; SEASONAL",
+  "tag": "WFRM",
+  "excerpt": "Same checks, harder conditions. Here's what to watch when it's cold.",
+  "minutes": 4,
+  "related": [
+    "fuel-farm-daily-check",
+    "winter-fueling-cold-fuel-fsii",
+    "fuel-density-vs-temperature"
+  ],
+  "faq": [
+    [
+      "What if a fuel farm sump won't drain in winter?",
+      "Don't force it. FAA guidance notes that fuel that won't drain freely can mean a line or sump is blocked by ice or sediment, and forcing a frozen drain can damage it. Follow your procedures, tell your supervisor, and don't put fuel from that system in service until the sump has been checked."
+    ],
+    [
+      "Why check tank vents in winter?",
+      "A vent blocked by snow or ice can't let air in or out as the tank is filled or emptied. Keeping vents clear is a common item on cold-weather checklists for fuel storage."
+    ],
+    [
+      "Do cold readings need to be corrected?",
+      "Yes. Cold fuel is denser, so the hydrometer reads a lower API number. Using AvGrav's math, Jet A that reads 40.0 API at 15&deg;F corrects to 43.79 API at 60&deg;F, the same fuel that reads 46.0 at 85&deg;F."
+    ]
+  ],
+  "body": [
+    "<p>The fuel farm walk doesn't change in winter. Sumps, valves, vents, signs, and shutoffs all still get checked. What changes is how hard they are to check: ice in the drain, snow over a sign, a slick step to the tank. Winter is when it's tempting to rush the walk, and when it matters most not to.</p>",
+    "<p>Your procedures and your quality program set the actual checks. The <a href=\"fuel-farm-daily-check\">fuel farm daily check</a> covers the full walk. This post covers what winter adds.</p>",
+    "",
+    "<h2>Sumps and Frozen Drains</h2>",
+    "<p>Water in a tank or filter sump can freeze. FAA guidance notes that fuel that won't drain freely from a sump can mean the line or sump is blocked by ice or sediment. If a drain won't open, don't force it: forcing a frozen drain can damage it. Follow your procedures, tell your supervisor, and treat that system as unchecked until the sump has been drained and the sample looks right. An industry guide on storage tanks recommends removing water before the first freeze, which is one more reason to keep up with sumps in the fall.</p>",
+    "",
+    "<h2>Vents, Caps, and Hatches</h2>",
+    "<ul>",
+    "  <li><strong>Keep vents clear</strong> of snow and ice. A blocked vent can't let air move in or out as the tank level changes.</li>",
+    "  <li><strong>Check fill caps and hatches</strong> for ice that keeps them from sealing, and for melting snow that could find its way in.</li>",
+    "  <li><strong>Look at valves and handles</strong> for ice that makes them hard to operate.</li>",
+    "</ul>",
+    "",
+    "<h2>Signs, Markings, and Shutoffs</h2>",
+    "<ul>",
+    "  <li><strong>Brush snow off grade markings and signs,</strong> so the grade at every fill point and loading position is readable.</li>",
+    "  <li><strong>Clear the path to every emergency shutoff,</strong> and make sure the shutoff itself isn't buried or iced over.</li>",
+    "  <li><strong>Keep fire extinguishers reachable</strong> and free of ice.</li>",
+    "</ul>",
+    "",
+    "<h2>Footing</h2>",
+    "<p>Steps, ladders, and platforms around tanks get slick fast. Clear and treat them the way your procedures say, use the handrails, and wear footwear with real grip. The <a href=\"ramp-ppe\">PPE post</a> covers cold-weather gear. If a walkway isn't safe, report it before someone falls, rather than working around it.</p>",
+    "",
+    "<h2>Cold Readings</h2>",
+    "<p>Cold fuel is denser, so a hydrometer reads a lower API number in winter than in summer, even on the same fuel. Using AvGrav's correction math, Jet A that reads 40.0 API at 15&deg;F corrects to 43.79 API at 60&deg;F, the same fuel that reads 46.0 on an 85&deg;F afternoon. Without the correction, those two readings look like different fuel. The <a href=\"fuel-density-vs-temperature\">cold fuel post</a> explains why.</p>",
+    "<p>Take the temperature from the sample, not the air, and let the thermometer settle. Readings taken out in the wind can drift as the sample cools in your hand.</p>",
+    "",
+    "<h2>Before the Next Cold Snap</h2>",
+    "<p>Have what you need ready before it's cold: ice melt and shovels near the farm, spare gloves that stay dry, a working flashlight for dark mornings, and a plan for who clears the paths and shutoffs after a storm. It's easier to stock up in a calm week than in the middle of one.</p>",
+    "",
+    "<h2>Write Down What Winter Changed</h2>",
+    "<p>Note anything the cold affected: a frozen drain, an iced vent, a reading you had to retake. A pattern across a few cold mornings tells maintenance where to look. The <a href=\"winter-fueling-cold-fuel-fsii\">winter fueling post</a> covers the fueling side of cold weather.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p><a href=\"../avgrav\">AvGrav</a> corrects cold readings to 60&deg;F, so a winter reading can be compared with the paperwork and with summer readings on the same tank. Save each one under the tank's name in <strong>Tank or Truck</strong>, with a note about the conditions. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>For the weather at your airport before the morning walk, <a href=\"../\">AvClock</a>, from the same developer, shows plain-English weather and the local time for any airport.</p>"
+  ]
+}
