@@ -765,7 +765,8 @@
     ],
     "avgrav": "Correcting cold readings to 60&deg;F.",
     "avoid": "Specific temperatures for fuel properties unless computed with avgrav-math.js.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-11-29"
   },
   {
     "slug": "handling-a-fuel-complaint",
