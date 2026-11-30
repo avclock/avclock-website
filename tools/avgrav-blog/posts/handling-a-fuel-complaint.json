@@ -1,0 +1,75 @@
+{
+  "slug": "handling-a-fuel-complaint",
+  "title": "When a Customer Questions the Fuel",
+  "description": "How line service can handle it when a pilot or operator questions the fuel: listen first, protect the evidence, pull the records, involve a supervisor, and follow up.",
+  "date": "2026-11-30",
+  "eyebrow": "FBO &middot; SERVICE",
+  "tag": "CMPL",
+  "excerpt": "Listen, protect the evidence, find the records. Don't argue.",
+  "minutes": 4,
+  "related": [
+    "fuel-quality-audit-prep",
+    "photographing-fuel-samples",
+    "fuel-tickets-done-right"
+  ],
+  "faq": [
+    [
+      "What should line service do first when a pilot questions the fuel?",
+      "Listen and take it seriously. Get the details: which aircraft, when it was fueled, from which truck or pump, and what they saw or noticed. Then tell your supervisor and follow your procedures."
+    ],
+    [
+      "Should the truck or tank stay in service?",
+      "Follow your procedures. They may call for holding the equipment that delivered the fuel until it has been checked, so the question doesn't spread to more aircraft."
+    ],
+    [
+      "What records help answer a fuel question?",
+      "The fuel ticket, the truck's and tank's daily checks and sample results, delivery paperwork for that batch, and any retained samples your program keeps. Good records are what turn a question into an answer."
+    ]
+  ],
+  "body": [
+    "<p>Sooner or later, a pilot or operator will question the fuel. Maybe they found water in a sump, maybe the color looked off, maybe the engine ran rough after fueling, or maybe the numbers on the ticket don't match their gauges. How the FBO responds in the first few minutes shapes everything after.</p>",
+    "<p>Your FBO's procedures and your quality program say exactly what to do. This post covers the general approach. It isn't legal advice, and questions about responsibility belong with your management.</p>",
+    "",
+    "<h2>Listen First</h2>",
+    "<p>Take the concern seriously, even if you're sure the fuel is fine. Don't argue, and don't guess at causes. Get the facts while they're fresh:</p>",
+    "<ul>",
+    "  <li>The aircraft and tail number.</li>",
+    "  <li>When it was fueled, how much, and which grade.</li>",
+    "  <li>Which truck or pump it came from.</li>",
+    "  <li>What they saw or noticed, in their words.</li>",
+    "</ul>",
+    "<p>Then tell your supervisor right away.</p>",
+    "",
+    "<h2>Protect the Evidence</h2>",
+    "<p>If there's a question about the fuel, the most useful thing you can do is keep the evidence intact, following your procedures:</p>",
+    "<ul>",
+    "  <li><strong>Hold the equipment</strong> that delivered the fuel, if your procedures say to, so the question doesn't spread to more aircraft.</li>",
+    "  <li><strong>Take samples</strong> the way your program says, in clean containers, labeled with what they are, where they came from, and when. A military study on fuel contamination recommends collecting retain samples as soon as a significant problem is suspected, so they're available for further testing.</li>",
+    "  <li><strong>Photograph samples</strong> in good light. The <a href=\"photographing-fuel-samples\">sample photo post</a> covers how.</li>",
+    "  <li><strong>Don't drain or clean anything</strong> until your supervisor says so.</li>",
+    "</ul>",
+    "",
+    "<h2>Pull the Records</h2>",
+    "<p>Good records turn a question into an answer. Gather what your program keeps for that fueling:</p>",
+    "<ul>",
+    "  <li>The fuel ticket. The <a href=\"fuel-tickets-done-right\">fuel ticket post</a> covers what should be on it.</li>",
+    "  <li>The truck's and tank's daily checks and sample results.</li>",
+    "  <li>Delivery paperwork for the batch, and the gravity readings that went with it.</li>",
+    "  <li>Retained samples, if your program keeps them. Some operators keep samples from each delivery for a set time as a physical record of the fuel as received.</li>",
+    "</ul>",
+    "<p>The <a href=\"fuel-quality-audit-prep\">audit prep post</a> covers keeping these records findable before you need them.</p>",
+    "",
+    "<h2>When It's a Numbers Question</h2>",
+    "<p>Sometimes the question isn't the fuel itself but the quantity or the weight: the ticket doesn't match what the crew's gauges show. Check the meter readings, whether the volume was metered or corrected to 60&deg;F, and the gravity used for the weight. The <a href=\"fuel-density-uplift-check\">density uplift check post</a> covers how crews compare those numbers.</p>",
+    "",
+    "<h2>Keep the Customer Informed</h2>",
+    "<p>Tell them what you're doing and when they'll hear back, and then call when you said you would. Don't make promises about cause or outcome. Leave those to your supervisor and management once the facts are in.</p>",
+    "",
+    "<h2>Follow Up and Learn</h2>",
+    "<p>Once it's resolved, close the loop with the customer, and record what happened and what was found. Whether the fuel was fine or not, it's a chance to check that your procedures worked and your records were complete. If something was missing, fix it now, not during the next complaint.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>When a question comes up, the first thing anyone asks is what that truck's fuel looked like. In <a href=\"../avgrav\">AvGrav</a>, each reading saves to History with the time, the fuel, the <strong>Tank or Truck</strong>, photos, and a note. The observed and corrected values can't be changed after saving, and edits to other fields are kept in an edit history. Export a day, a week, or everything as a <strong>Spreadsheet (CSV)</strong> or <strong>Summary PDF</strong>. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>Timelines matter when a fueling is questioned. If yours are kept in UTC, <a href=\"../\">AvClock</a>, from the same developer, shows UTC next to local time for any airport.</p>"
+  ]
+}
