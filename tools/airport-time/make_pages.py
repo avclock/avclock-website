@@ -196,13 +196,19 @@ def page(a, f, all_airports, today):
     else:
         offset_sentence = f"{short} ({code}) is on {zl}, {std_t} all year. Its clocks don't change for daylight saving time."
 
-    title = f"Time at {short} Airport ({code}): Local Time and Zulu"
+    # Titles lead with what people actually type ("jfk time now", "time
+    # in cdg"): Search Console, 2026-11-30, showed thousands of
+    # impressions a month on these pages and almost no clicks with the
+    # old "Time at ... Airport" titles.
+    title = f"{code} Time Now: Local Time at {short} Airport"
     if len(title) > 65:
-        title = f"Time at {short} ({code}): Local Time and Zulu"
-    desc = (f"The current local time at {short} Airport ({code}, {a['icao']}), live, with Zulu time, "
-            f"the time zone ({offset_text(f['std'])}"
+        title = f"{code} Time Now: Local Time at {short}"
+    if len(title) > 65:
+        title = f"{code} Time Now: Local Time and Zulu"
+    desc = (f"What time is it at {code} right now? A live clock for {short} Airport ({a['icao']}) "
+            f"with Zulu time, the time zone ({offset_text(f['std'])}"
             + (f" / {offset_text(f['dst'])}" if f["dst"] is not None else "")
-            + "), sunrise, and sunset.")
+            + "), and today's sunrise and sunset.")
 
     # Clock changes
     rows = []
