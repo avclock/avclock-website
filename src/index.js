@@ -4,7 +4,7 @@
 // serves the static site (functions/api/*.js is dead code kept only
 // for reference; this file supersedes it). Static files are served by
 // the assets layer without running this Worker at all, so only
-// /api/track and /api/stats count as Worker requests.
+// /api/track, /api/stats, and /api/feed count as Worker requests.
 //
 // SAME FILE in avclock-website and not-yet-privacy -- change both.
 //
@@ -43,6 +43,13 @@ export default {
     if (url.pathname === "/api/stats" && request.method === "GET") {
       return handleStats(request, env, ctx);
     }
+    // The counters as raw rows, for avclockapp.com's all-products summary
+    // (src/summary.js there). Only with "Authorization: Bearer
+    // <FEED_TOKEN>"; without the secret set, or with a wrong token, it's
+    // an ordinary 404.
+    if (url.pathname === "/api/feed" && request.method === "GET") {
+      return handleFeed(request, env);
+    }
 
     return env.ASSETS.fetch(request);
   }
@@ -77,6 +84,27 @@ async function handleTrack(request, env) {
     // isn't counted. Never surface that as a broken response.
   }
   return new Response(null, { status: 204 });
+}
+
+export function tokenMatches(request, env) {
+  const want = env.FEED_TOKEN || "";
+  const got = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+  if (want.length < 32 || got.length !== want.length) return false;
+  let diff = 0;
+  for (let i = 0; i < want.length; i++) diff |= want.charCodeAt(i) ^ got.charCodeAt(i);
+  return diff === 0;
+}
+
+async function handleFeed(request, env) {
+  if (!tokenMatches(request, env) || !env.ANALYTICS_KV) return new Response("Not found", { status: 404 });
+  const rows = [];
+  let cursor;
+  do {
+    const page = await env.ANALYTICS_KV.list({ prefix: "total:", cursor });
+    for (const k of page.keys) if (k.metadata) rows.push(k.metadata);
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return new Response(JSON.stringify({ rows }), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
 }
 
 async function handleStats(request, env, ctx) {
