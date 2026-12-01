@@ -1,0 +1,69 @@
+{
+  "slug": "line-service-shift-handover",
+  "title": "The Shift Handover: What the Next Crew Needs to Know",
+  "description": "What a good line service shift handover covers: expected arrivals, open orders, equipment out of service, fuel farm status, and writing it down so nothing gets lost.",
+  "date": "2026-12-01",
+  "eyebrow": "FBO &middot; OPERATIONS",
+  "tag": "SHFT",
+  "excerpt": "The next shift only knows what you tell them. Tell them.",
+  "minutes": 4,
+  "related": [
+    "fuel-farm-daily-check",
+    "fuel-truck-daily-check",
+    "training-records-line-techs"
+  ],
+  "faq": [
+    [
+      "What should a line service shift handover include?",
+      "Whatever your procedures call for. Common items are expected arrivals and departures, open fuel orders and requests, equipment out of service and why, fuel farm and truck status, deliveries, and anything unusual that happened."
+    ],
+    [
+      "Should a handover be written or spoken?",
+      "Both, when you can. A short conversation lets the next shift ask questions, and a written log means nothing depends on someone's memory. FAA human factors material recommends a set time and place for a formal turnover."
+    ],
+    [
+      "Why do handovers matter so much?",
+      "Because information is most likely to get lost when responsibility changes hands. Research on aviation maintenance has linked shift handovers with a higher risk of communication failures."
+    ]
+  ],
+  "body": [
+    "<p>Shift changes are where things get lost. The outgoing tech knows the truck with the bad filter, the crew that called about a 6 a.m. departure, and the delivery that arrived late. The incoming tech knows none of it unless someone says so. A good handover takes a few minutes and saves the next shift from finding out the hard way.</p>",
+    "",
+    "<h2>Why Handovers Need Care</h2>",
+    "<p>This isn't just a line service problem. Research on aviation maintenance has linked shift handovers with a higher risk of communication failures and errors, and FAA human factors material recommends a set time and place for a formal turnover. The same thinking applies on the ramp. Your procedures set what's required; the habit of doing it well is up to everyone.</p>",
+    "",
+    "<h2>What the Next Shift Needs to Know</h2>",
+    "<ul>",
+    "  <li><strong>Expected arrivals and departures,</strong> with times, fuel orders, and any services requested.</li>",
+    "  <li><strong>Open requests:</strong> anything a crew asked for that hasn't happened yet, and anyone waiting on a callback.</li>",
+    "  <li><strong>Equipment out of service,</strong> why, and whether it's tagged. A truck that's down needs to stay down until it's cleared.</li>",
+    "  <li><strong>Fuel farm and truck status:</strong> levels, the day's checks, sample results, and anything unusual.</li>",
+    "  <li><strong>Deliveries</strong> received or expected, and whether tanks are back in service after receiving.</li>",
+    "  <li><strong>Anything unusual:</strong> a spill, a complaint, a near miss, a fuel question, or weather that's coming.</li>",
+    "</ul>",
+    "",
+    "<h2>Talk, Then Write</h2>",
+    "<p>A short conversation lets the next shift ask questions and catch what a note would miss. A written log means nothing depends on anyone's memory, and it's there for the shift after that too. When you can, do both:</p>",
+    "<ul>",
+    "  <li><strong>Walk through it together,</strong> face to face, at the start of the shift.</li>",
+    "  <li><strong>Use the same log or form</strong> every time, so nothing gets skipped.</li>",
+    "  <li><strong>Be specific.</strong> \"Truck 2 out of service, filter, tagged, maintenance called\" beats \"check truck 2.\"</li>",
+    "</ul>",
+    "",
+    "<h2>Keep It Short and Useful</h2>",
+    "<p>A handover isn't a story of the whole shift. Lead with what the next shift has to act on, then what they need to watch, then anything that's just good to know. If an item is finished and has no effect on the next shift, it can stay in the log without being said out loud.</p>",
+    "",
+    "<h2>When There's No Overlap</h2>",
+    "<p>At smaller FBOs, shifts don't always overlap, and the outgoing tech may be gone before the next one arrives. That's when the written log does all the work. Write it as if the reader has never been to your FBO, and leave a phone number for anything that can't wait.</p>",
+    "",
+    "<h2>Starting Your Shift</h2>",
+    "<p>The incoming side matters too. Read the log, ask about anything unclear, and walk the ramp and fuel farm before the first airplane. The <a href=\"fuel-farm-daily-check\">fuel farm daily check</a> and the <a href=\"fuel-truck-daily-check\">fuel truck daily check</a> cover what to look at. If something doesn't match the handover, find out why before you start fueling.</p>",
+    "",
+    "<h2>Make It Part of Training</h2>",
+    "<p>New techs should learn the handover as part of the job, not pick it up by watching. Show them the log, what goes in it, and what a good entry looks like. The <a href=\"training-records-line-techs\">training records post</a> covers keeping track of what each tech has learned.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>The day's fuel readings are an easy thing to hand over. In <a href=\"../avgrav\">AvGrav</a>, export today's readings from History as a <strong>Summary PDF</strong> or <strong>Spreadsheet (CSV)</strong>, each with the time, the fuel, the <strong>Tank or Truck</strong>, and any notes. The next shift sees what was checked and what was found. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>Handover logs are clearer with one time standard. If yours uses UTC, <a href=\"../\">AvClock</a>, from the same developer, shows UTC next to local time for any airport.</p>"
+  ]
+}
