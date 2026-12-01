@@ -29,6 +29,11 @@ analytics.html                    Private live-stats dashboard (should be gated,
 airport-time/                     "What time is it at <airport>" pages for 65 busy airports plus an index,
                                   written by tools/airport-time/make_pages.py (rerun yearly: the clock
                                   change tables run through next year); js/airport-time.js keeps them live
+src/worker.js, src/summary.js      "Everything at a Glance" on analytics.html: a daily run (cron, 1400 UTC) gathers
+                                  App Store Connect sales, Search Console, the Chrome listing (public page and
+                                  Google Analytics), App Store ratings, and both sites' own counts into KV
+                                  "summary:latest". Keys are Worker secrets, set by "Set Up Dashboard.command"
+                                  (double-click; it walks through each step). src/index.js stays the shared file.
 tools/indexnow.py                 Tells Bing and the other IndexNow engines a page is new or changed
                                   (key file: the 32-hex .txt at the root). After a deploy:
                                   python3 tools/indexnow.py airport-time/lhr.html (or no args: whole sitemap)

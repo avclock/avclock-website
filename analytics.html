@@ -39,9 +39,44 @@
     background: var(--panel); border: 1px solid var(--hairline); color: var(--muted-2);
   }
   .app-tab.active { background: var(--beacon-strong); border-color: var(--beacon-strong); color: var(--ink); }
+  .glance-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 20px; }
+  .glance-card { background: var(--panel); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 18px 20px; }
+  .glance-card h3 { margin: 0 0 10px; font-size: 16px; }
+  .glance-row { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--hairline); font-size: 14px; color: var(--muted); }
+  .glance-row:last-child { border-bottom: none; }
+  .glance-row .v { font-family: var(--mono); color: var(--paper); text-align: right; white-space: nowrap; }
+  .glance-row .d { font-family: var(--mono); font-size: 12px; margin-left: 6px; }
+  .glance-row .d.up { color: var(--vfr); }
+  .glance-row .d.down { color: var(--amber); }
+  .glance-alerts { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .glance-alert { border-left: 3px solid var(--amber); background: var(--panel); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 13.5px; color: var(--muted); }
+  .glance-alert.info { border-left-color: var(--beacon); }
+  .glance-bars { display: flex; align-items: flex-end; gap: 4px; height: 70px; margin-top: 10px; }
+  .glance-bars div { flex: 1; background: var(--beacon); border-radius: 3px 3px 0 0; min-height: 2px; }
+  .glance-bars div.none { background: var(--hairline-strong); }
+  .glance-muted { color: var(--muted-2); font-size: 12.5px; margin-top: 8px; }
+  .glance-status { font-family: var(--mono); font-size: 12px; }
+  .glance-status.ok { color: var(--vfr); }
+  .glance-status.err { color: var(--amber); }
+  .glance-status.off { color: var(--muted-2); }
 </style>
 </head>
 <body>
+
+<section id="glance">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-eyebrow">Private &middot; every product</div>
+      <h2>Everything at a Glance</h2>
+      <p>Downloads, sales, store listings, Google search, and site visits for every app, gathered once a day by the site's Worker (<code>src/summary.js</code>). Each line is the last 7 days, with the 7 days before in brackets.</p>
+    </div>
+    <div class="refresh-note" id="glance-updated">loading&hellip;</div>
+    <div class="glance-alerts" id="glance-alerts"></div>
+    <div class="glance-grid" id="glance-products"></div>
+    <div class="glance-grid" id="glance-sites"></div>
+    <div class="glance-grid" id="glance-extra"></div>
+  </div>
+</section>
 
 <section>
   <div class="container">
@@ -282,5 +317,168 @@
 })();
 </script>
 
+<script>
+// Everything at a Glance: renders /api/stats?summary=1 (src/summary.js).
+// Every string from a source goes in with textContent, never innerHTML:
+// search queries come from strangers.
+(function () {
+  var PRODUCTS = [
+    { name: "AvClock", premium: "Premium" },
+    { name: "AvGrav", premium: null },
+    { name: "Not Yet", premium: "Premium", chrome: true }
+  ];
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function card(title) {
+    var c = el("div", "glance-card");
+    c.appendChild(el("h3", null, title));
+    return c;
+  }
+  function line(c, label, value, delta) {
+    var r = el("div", "glance-row");
+    r.appendChild(el("span", null, label));
+    var v = el("span", "v", value);
+    if (delta) v.appendChild(delta);
+    r.appendChild(v);
+    c.appendChild(r);
+  }
+  function fmt(n) {
+    if (n == null) return "n/a";
+    return typeof n === "number" ? n.toLocaleString("en-US", { maximumFractionDigits: 1 }) : String(n);
+  }
+  // A week pair: "12 [8]" plus a coloured change.
+  function pair(c, label, p, lowerIsBetter) {
+    if (!p) return line(c, label, "n/a");
+    var d = null;
+    if (p.week != null && p.lastWeek != null) {
+      var diff = Math.round((p.week - p.lastWeek) * 10) / 10;
+      var good = lowerIsBetter ? diff < 0 : diff > 0;
+      d = el("span", "d " + (diff === 0 ? "" : good ? "up" : "down"), diff === 0 ? "=" : (diff > 0 ? "+" : "") + fmt(diff));
+    }
+    line(c, label, fmt(p.week) + " [" + fmt(p.lastWeek) + "]", d);
+  }
+  function money(obj) {
+    var parts = Object.keys(obj || {}).map(function (k) { return (k === "USD" ? "$" : k + " ") + obj[k].toFixed(2); });
+    return parts.length ? parts.join(" + ") : "$0.00";
+  }
+  function salesFor(map, name) {
+    var key = Object.keys(map || {}).filter(function (k) { return k.indexOf(name) === 0; })[0];
+    return key ? map[key] : { downloads: 0, purchases: 0, proceeds: {} };
+  }
+  function ok(src) { return src && src.ok === true ? src.data : null; }
+
+  function render(s) {
+    var updated = document.getElementById("glance-updated");
+    var alerts = document.getElementById("glance-alerts");
+    var products = document.getElementById("glance-products");
+    var sites = document.getElementById("glance-sites");
+    var extra = document.getElementById("glance-extra");
+    [alerts, products, sites, extra].forEach(function (n) { n.textContent = ""; });
+    if (!s || s.empty) {
+      updated.textContent = "No summary yet. It runs every day at 1400 UTC, or right away from Set Up Dashboard.command.";
+      return;
+    }
+    var src = s.sources || {};
+    updated.textContent = "Updated " + new Date(s.generatedAt).toLocaleString() + ". Search Console runs about 3 days behind, and App Store sales about 1 day.";
+    (s.alerts || []).forEach(function (a) { alerts.appendChild(el("div", "glance-alert " + (a.level === "info" ? "info" : ""), a.text)); });
+
+    var apps = ok(src.apps) || {}, sales = ok(src.sales), chrome = ok(src.chrome), listing = ok(src.listing);
+    PRODUCTS.forEach(function (p) {
+      var c = card(p.name);
+      if (sales) {
+        var w = salesFor(sales.week, p.name), l = salesFor(sales.lastWeek, p.name);
+        pair(c, "App Store downloads", { week: w.downloads, lastWeek: l.downloads });
+        if (p.premium) pair(c, p.premium + " purchases", { week: w.purchases, lastWeek: l.purchases });
+        line(c, "Proceeds", money(w.proceeds) + " [" + money(l.proceeds) + "]");
+      } else {
+        line(c, "App Store sales", "not connected");
+      }
+      var a = apps[p.name];
+      if (a && !a.missing) {
+        line(c, "Ratings", a.ratings + (a.stars ? " (" + fmt(a.stars) + " stars)" : ""));
+        line(c, "Version", a.version + (a.price ? ", " + a.price : ""));
+      }
+      if (p.chrome) {
+        if (chrome) {
+          line(c, "Chrome users (store count)", fmt(chrome.users));
+          line(c, "Chrome rating", chrome.ratings ? chrome.ratings + " (" + fmt(chrome.stars) + " stars)" : "none yet");
+          if (chrome.version) line(c, "Chrome version", chrome.version);
+        }
+        if (listing) pair(c, "Chrome listing visitors", listing.visitors);
+      }
+      products.appendChild(c);
+    });
+
+    if (sales && sales.daily) {
+      var c = card("App Store, last 14 days");
+      var bars = el("div", "glance-bars");
+      var max = Math.max.apply(null, sales.daily.map(function (d) { return (d.downloads || 0) + (d.purchases || 0); }).concat([1]));
+      sales.daily.forEach(function (d) {
+        var v = (d.downloads || 0) + (d.purchases || 0);
+        var b = el("div", d.downloads == null ? "none" : null);
+        b.style.height = d.downloads == null ? "2px" : Math.max(2, Math.round(v / max * 70)) + "px";
+        b.title = d.day + ": " + (d.downloads == null ? "not published yet" : d.downloads + " downloads, " + d.purchases + " purchases");
+        bars.appendChild(b);
+      });
+      c.appendChild(bars);
+      c.appendChild(el("div", "glance-muted", "Downloads plus purchases each day, all apps. Grey: Apple hasn't published that day yet."));
+      extra.appendChild(c);
+    }
+
+    var siteData = ok(src.sites) || {}, search = ok(src.search) || {};
+    ["avclockapp.com", "notyetcb.com"].forEach(function (name) {
+      var c = card(name);
+      var v = siteData[name];
+      if (v) {
+        pair(c, "Page views", v.views);
+        pair(c, "App Store button clicks", v.appStoreClicks);
+        if (name === "notyetcb.com") {
+          pair(c, "Chrome Web Store clicks", v.chromeClicks);
+          pair(c, "Payhip clicks", v.payhipClicks);
+        }
+        if (v.views && v.views.week == null) c.appendChild(el("div", "glance-muted", "Weekly numbers start 7 days after the first daily run."));
+      } else {
+        line(c, "Site visits", "not connected");
+      }
+      var g = search[name];
+      if (g && !g.error) {
+        pair(c, "Google clicks", g.clicks);
+        pair(c, "Google impressions", g.impressions);
+        pair(c, "Average position", g.position, true);
+        if (g.topSearches && g.topSearches.length) {
+          c.appendChild(el("div", "glance-muted", "Top searches"));
+          g.topSearches.slice(0, 6).forEach(function (q) { line(c, q.q, q.clicks + " / " + q.impressions + " @ " + fmt(q.position)); });
+        }
+      } else if (g && g.error) {
+        c.appendChild(el("div", "glance-muted", g.error));
+      }
+      sites.appendChild(c);
+    });
+
+    var conn = card("Connections");
+    Object.keys(src).forEach(function (k) {
+      var x = src[k];
+      var r = el("div", "glance-row");
+      r.appendChild(el("span", null, x.label || k));
+      var st = x.ok === true ? ["ok", "connected"] : x.ok === false ? ["err", "error"] : ["off", "needs " + (x.missing || []).join(", ")];
+      var v = el("span", "glance-status " + st[0], st[1]);
+      if (x.ok === false) v.title = x.error;
+      r.appendChild(v);
+      conn.appendChild(r);
+    });
+    conn.appendChild(el("div", "glance-muted", "Not connected yet? Double-click Set Up Dashboard.command in the avclock-website folder."));
+    extra.appendChild(conn);
+  }
+
+  fetch("/api/stats?summary=1", { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(render)
+    .catch(function () { document.getElementById("glance-updated").textContent = "Couldn't load the summary."; });
+})();
+</script>
 </body>
 </html>
