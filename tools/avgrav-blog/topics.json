@@ -791,7 +791,8 @@
     "facts": [],
     "avgrav": "Exporting the day's readings as a Summary PDF for the handover.",
     "avoid": "Invented scheduling rules.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-01"
   },
   {
     "slug": "fuel-filter-change-day",
