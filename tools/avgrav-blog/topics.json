@@ -807,7 +807,8 @@
     ],
     "avgrav": "A gravity reading after the change, saved under the truck's name.",
     "avoid": "Change intervals and pressure limits.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-02"
   },
   {
     "slug": "avgas-100ll-vs-mogas",

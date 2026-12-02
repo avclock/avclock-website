@@ -1,0 +1,66 @@
+{
+  "slug": "fuel-filter-change-day",
+  "title": "Filter Change Day: What Line Service Should Know",
+  "description": "What line service should know when fuel filters get changed: why it happens, taking the equipment out of service, flushing and sampling per the manual, and records.",
+  "date": "2026-12-02",
+  "eyebrow": "FUEL QC &middot; EQUIPMENT",
+  "tag": "FLTR",
+  "excerpt": "New elements, same rules: the equipment isn't back in service until it's been checked.",
+  "minutes": 4,
+  "related": [
+    "filter-differential-pressure",
+    "fuel-truck-daily-check",
+    "fuel-farm-daily-check"
+  ],
+  "faq": [
+    [
+      "Why are aviation fuel filters changed?",
+      "For the reasons your quality program and the filter maker set: differential pressure reaching its limit, a time or service limit, a failed test, or a quality problem. The intervals and limits come from your procedures, not from a general rule."
+    ],
+    [
+      "What standard covers aviation fuel filter/water separators?",
+      "EI 1581, from the Energy Institute, sets laboratory performance and qualification requirements for aviation fuel filter/water separators. Its 7th edition was published in 2024."
+    ],
+    [
+      "What happened to filter monitors?",
+      "The Energy Institute withdrew EI 1583, its specification for aviation fuel filter monitors, in December 2020, because of concerns about monitors releasing super-absorbent polymer into fuel. Regulators and industry have been phasing them out. Follow your program on what your equipment uses."
+    ]
+  ],
+  "body": [
+    "<p>Changing the filter elements on a truck or at the fuel farm is maintenance work, usually done by trained people with the filter maker's instructions in hand. But it affects line service directly: the equipment is out of service while it happens, and it has to pass its checks before it goes back. Knowing what's going on keeps the right fuel going into the right airplanes.</p>",
+    "<p>Your procedures, your quality program, and the filter vessel maker's instructions are what you follow. This post covers the basics.</p>",
+    "",
+    "<h2>Why Filters Get Changed</h2>",
+    "<p>Filters get changed for the reasons your program sets: differential pressure reaching its limit, a time or service limit, a failed test, or a quality problem. The <a href=\"filter-differential-pressure\">differential pressure post</a> covers the gauge that often starts the conversation. Intervals and limits come from your procedures and the filter maker, not from a general rule.</p>",
+    "",
+    "<h2>The Filters Themselves</h2>",
+    "<p>Filter/water separators used in aviation fuel are commonly qualified to EI 1581, a specification from the Energy Institute. Its 7th edition was published in 2024. Filter monitors, an older type, are being phased out: the Energy Institute withdrew EI 1583, the monitor specification, in December 2020 over concerns about monitors releasing super-absorbent polymer into fuel. Replacement elements should be the type and part your equipment and program call for, nothing else.</p>",
+    "",
+    "<h2>Out of Service Means Out of Service</h2>",
+    "<ul>",
+    "  <li><strong>The equipment is tagged</strong> out of service before the work starts, the way your procedures say.</li>",
+    "  <li><strong>Nobody fuels from it</strong> until it's been checked and released, even if the job looks finished.</li>",
+    "  <li><strong>Plan around it.</strong> If a truck will be down, adjust the day's fueling so nobody is tempted to rush it back.</li>",
+    "</ul>",
+    "",
+    "<h2>After the Change</h2>",
+    "<p>New elements don't mean the system is ready. The filter vessel maker's instructions and your program say what has to happen before the equipment goes back in service. That can include:</p>",
+    "<ul>",
+    "  <li><strong>Flushing</strong> the way the manual says.</li>",
+    "  <li><strong>Sampling</strong> at the points your procedures name, and checking that each sample is clean and bright, with no water, particles, or fibers.</li>",
+    "  <li><strong>Checking for leaks</strong> at the vessel and its fittings.</li>",
+    "  <li><strong>Recording the gauge</strong> reading with the new elements, as a starting point.</li>",
+    "</ul>",
+    "<p>If anything doesn't look right, the equipment stays out of service and your supervisor decides what's next.</p>",
+    "",
+    "<h2>Records</h2>",
+    "<p>Write down the change: the date, the equipment, why it was changed, the elements installed, who did the work, the flush and sample results, and who released it. That record shows the filter history for that truck or vessel, which helps with audits and with spotting a pattern, such as one truck that needs new elements far more often than the others. The <a href=\"fuel-truck-daily-check\">fuel truck daily check</a> and the <a href=\"fuel-farm-daily-check\">fuel farm daily check</a> cover where filter checks fit into the rest of the day.</p>",
+    "",
+    "<h2>Where Line Service Fits In</h2>",
+    "<p>Line techs may not do the change, but they're often the first to notice something: a gauge creeping up, a sample that isn't clean, or a fitting that's weeping. Report it, even if it seems small.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>Once the equipment is back in service, a gravity reading is a quick check that the fuel is what it should be. In <a href=\"../avgrav\">AvGrav</a>, save it under the truck's name in <strong>Tank or Truck</strong>, with a note that the filters were just changed and a photo of the sample. It's a reference tool, not a replacement for your QC program or your maintenance records.</p>",
+    "<p>If your maintenance records use UTC, <a href=\"../\">AvClock</a>, from the same developer, shows UTC next to local time for any airport.</p>"
+  ]
+}
