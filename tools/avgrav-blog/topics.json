@@ -823,7 +823,8 @@
     ],
     "avgrav": "Picking the right fuel so the range color is meaningful.",
     "avoid": "Telling anyone which aircraft can use mogas.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-03"
   },
   {
     "slug": "fuel-sampling-from-aircraft",

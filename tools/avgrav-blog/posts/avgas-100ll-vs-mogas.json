@@ -1,0 +1,58 @@
+{
+  "slug": "avgas-100ll-vs-mogas",
+  "title": "Avgas, Mogas, and Why the Difference Matters at the Pump",
+  "description": "What mogas is, why some aircraft can use it only with the right approval, why ethanol is the big concern, and why it's never a stand-in for 100LL at the pump.",
+  "date": "2026-12-03",
+  "eyebrow": "FUEL QC &middot; GRADES",
+  "tag": "MOGS",
+  "excerpt": "Mogas is a real aviation option for some aircraft. It's never a substitute for avgas.",
+  "minutes": 4,
+  "related": [
+    "prevent-misfueling-jet-a-avgas",
+    "unleaded-avgas-line-service",
+    "fuel-colors-dyes"
+  ],
+  "faq": [
+    [
+      "What is mogas?",
+      "Mogas is motor gasoline, the kind sold for cars. Some aircraft engines can be approved to use it, usually through a supplemental type certificate (STC), under conditions the approval spells out."
+    ],
+    [
+      "Can mogas contain ethanol for aircraft use?",
+      "Auto fuel STCs prohibit ethanol-blended fuel. In 2006, the FAA issued a Special Airworthiness Information Bulletin, CE-07-06, warning that fuel containing ethanol isn't approved for aircraft with auto fuel STCs and telling owners to use alcohol-free fuel or go back to avgas."
+    ],
+    [
+      "Can line service decide whether an aircraft can take mogas?",
+      "No. Whether an aircraft can use mogas depends on its approvals and the owner's paperwork. Line service fuels the grade the crew orders, by name, and doesn't substitute one fuel for another."
+    ]
+  ],
+  "body": [
+    "<p>Some FBOs and airports sell mogas alongside 100LL, and some pilots ask for it by name. It's a legitimate fuel for some aircraft. But it isn't avgas, it can't stand in for avgas, and the details around it matter. Line service needs to know enough to fuel the right grade, every time, and to leave the rest to the people whose decision it is.</p>",
+    "",
+    "<h2>What Mogas Is</h2>",
+    "<p>Mogas is motor gasoline: fuel made for cars. Some aircraft engines can be approved to use it, usually through a supplemental type certificate, or STC, that sets out the conditions. Organizations such as EAA have offered auto fuel STCs for specific engines and airframes. Whether a particular aircraft qualifies is a question for its owner and its paperwork, not for the fuel truck.</p>",
+    "",
+    "<h2>The Ethanol Question</h2>",
+    "<p>The biggest concern with mogas in aircraft is ethanol. Auto fuel STCs prohibit ethanol-blended fuel. In 2006, the FAA issued a Special Airworthiness Information Bulletin, CE-07-06, warning that fuel containing ethanol isn't approved for aircraft with auto fuel STCs, and telling owners to use alcohol-free fuel or switch back to avgas. Much of the gasoline sold for cars contains ethanol, so ordinary pump gas isn't the same thing as ethanol-free mogas.</p>",
+    "",
+    "<h2>Never a Substitute</h2>",
+    "<ul>",
+    "  <li><strong>Fuel the grade ordered, by name.</strong> If a crew asks for 100LL, they get 100LL. If they ask for mogas, confirm it's what they want and that your FBO sells it for aircraft.</li>",
+    "  <li><strong>Don't offer mogas as a cheaper stand-in</strong> for avgas. Whether an aircraft can use it isn't line service's call.</li>",
+    "  <li><strong>Keep the products separate:</strong> tanks, trucks, nozzles, and markings, the same way you keep Jet A and avgas apart. The <a href=\"prevent-misfueling-jet-a-avgas\">misfueling post</a> covers the layers that prevent mix-ups.</li>",
+    "</ul>",
+    "",
+    "<h2>Telling Them Apart</h2>",
+    "<p>Don't rely on color to tell mogas from avgas. Automotive gasoline color varies, and 100LL is dyed blue, but a sample's color is only a first look. The <a href=\"fuel-colors-dyes\">fuel colors post</a> covers why. Gravity is a better second check. AvGrav's typical ranges for API at 60&deg;F are about 60 to 72 for 100LL and 55 to 65 for mogas. The ranges overlap, so gravity can't always tell the two apart either, but a reading far outside the expected range for the fuel you think you have is a reason to stop.</p>",
+    "",
+    "<h2>Unleaded Avgas Isn't Mogas</h2>",
+    "<p>Newer unleaded aviation gasolines, such as UL94, are made and approved as aviation fuels. They're not the same thing as mogas, even though both are unleaded. Each has its own approvals, markings, and handling. The <a href=\"unleaded-avgas-line-service\">unleaded avgas post</a> covers what line service should know about those.</p>",
+    "",
+    "<h2>If Your FBO Sells Mogas</h2>",
+    "<p>Treat it with the same care as any aviation fuel: quality checks, clear markings, separate equipment, and records. Know how your FBO confirms it's ethanol-free, and follow your procedures for the checks. If a pilot asks whether their aircraft can use it, the answer is in their aircraft's paperwork. Make sure every tech knows where mogas is stored, how it's marked, and which truck or pump it comes from.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>The range color in <a href=\"../avgrav\">AvGrav</a> only means something when the right fuel is picked. Choose <strong>Avgas 100LL</strong> or <strong>Mogas</strong> to match what's actually in the tank, take the reading and its temperature, and the corrected result is colored against that fuel's typical range. Save it under the tank's name with a note. It's a reference tool, not a fuel test or a replacement for your QC program.</p>",
+    "<p>Pilots planning an auto fuel stop often check where they're headed first. <a href=\"../\">AvClock</a>, from the same developer, shows the local time and plain-English weather at any airport.</p>"
+  ]
+}
