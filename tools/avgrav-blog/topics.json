@@ -838,7 +838,8 @@
     ],
     "avgrav": "Light: a reading on the truck for comparison, saved with a note.",
     "avoid": "Telling pilots how to do their preflight.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-04"
   },
   {
     "slug": "first-week-new-fbo-manager",
