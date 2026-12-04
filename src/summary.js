@@ -28,8 +28,8 @@
 export const APPS = [
   { name: "AvClock", id: "6780675251" },
   { name: "AvGrav", id: "6804878148" },
-  { name: "Not Yet", id: "6809032127" }
-  // Shotstand: add { name: "Shotstand", id: "..." } once it's live.
+  { name: "Not Yet", id: "6809032127" },
+  { name: "Shotstand", id: "6819417224" }
 ];
 const CHROME_ID = "khnmgmcadldcnaaanmiegakemljjhfnf";
 const SITES = [
