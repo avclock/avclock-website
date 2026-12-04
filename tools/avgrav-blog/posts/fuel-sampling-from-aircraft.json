@@ -1,0 +1,65 @@
+{
+  "slug": "fuel-sampling-from-aircraft",
+  "title": "When a Pilot Sumps the Airplane After You Fuel",
+  "description": "Why pilots sump their fuel after you fuel, how line service can help, what to do with the sample, and what to do if they find water or the wrong color.",
+  "date": "2026-12-04",
+  "eyebrow": "LINE SERVICE &middot; FUELING",
+  "tag": "SUMP",
+  "excerpt": "A pilot checking your fuel isn't a complaint. It's part of how it's supposed to work.",
+  "minutes": 4,
+  "related": [
+    "pilot-at-fueling",
+    "handling-a-fuel-complaint",
+    "water-in-jet-fuel"
+  ],
+  "faq": [
+    [
+      "Why do pilots sump the fuel after it's been fueled?",
+      "Water and sediment settle at the lowest points of a fuel system, so pilots drain samples from those points to check what's in their tanks. Fueling can stir up sediment or add water, which is why many pilots check after a fueling as well as before the first flight of the day."
+    ],
+    [
+      "Where should a pilot's fuel sample go?",
+      "Not on the ramp. AOPA's Air Safety Institute has published a safety tip against dumping sumped fuel on the ground. Have a disposal container available, and follow your FBO's procedures for emptying it."
+    ],
+    [
+      "What should line service do if a pilot finds water after fueling?",
+      "Take it seriously and don't argue. Look at the sample with them, tell your supervisor, and follow your procedures, which usually means checking the truck or pump that delivered the fuel before it's used again."
+    ]
+  ],
+  "body": [
+    "<p>You've just finished fueling, and the pilot walks out with a sampling cup and starts draining the sumps. That's not a sign they don't trust you. Checking the fuel in their own tanks is part of their job, and it's one of the layers that keeps bad fuel out of an engine. Line service can make it easier, and should be ready for what happens if they find something.</p>",
+    "<p>How a pilot does their preflight is up to them and their aircraft's manuals. This post is about the line's side of it.</p>",
+    "",
+    "<h2>Why Pilots Sump After Fueling</h2>",
+    "<p>Water and sediment settle at the lowest points of an aircraft's fuel system, so pilots drain samples from those points to see what's there. Fueling can stir up sediment or add water, which is why many pilots sump after a fueling as well as before the first flight of the day. AOPA's Air Safety Institute has noted that contaminants need time to settle after fueling, so a pilot may wait a while before sampling.</p>",
+    "",
+    "<h2>Make It Easy</h2>",
+    "<ul>",
+    "  <li><strong>Give them time.</strong> If they want to wait before sampling, work around it rather than rushing them.</li>",
+    "  <li><strong>Have a disposal container handy.</strong> AOPA's Air Safety Institute has published a tip against dumping sumped fuel on the ramp. A container at the parking spot, or one you can bring, makes the right thing easy.</li>",
+    "  <li><strong>Empty it properly,</strong> the way your FBO's procedures say.</li>",
+    "  <li><strong>Keep a clean spare sampling cup</strong> at the desk for pilots who left theirs at home, if your FBO offers one.</li>",
+    "  <li><strong>Stay nearby</strong> if you can, so you're there if they have a question about what they see.</li>",
+    "</ul>",
+    "",
+    "<h2>If They Find Water or Something Wrong</h2>",
+    "<p>Sometimes a pilot's sample will show water, sediment, or a color that doesn't look right. When that happens:</p>",
+    "<ul>",
+    "  <li><strong>Don't argue</strong> and don't guess at causes. Look at the sample with them.</li>",
+    "  <li><strong>Tell your supervisor</strong> right away.</li>",
+    "  <li><strong>Check your side:</strong> the truck's or pump's latest sample results, and whether it should stay in service until it's checked, following your procedures.</li>",
+    "  <li><strong>Write down what happened:</strong> the aircraft, the time, the truck, and what was found.</li>",
+    "</ul>",
+    "<p>The water may have come from the aircraft's own tanks, caps, or seals, or it may not. Either way, it's not line service's call to decide on the spot. The <a href=\"handling-a-fuel-complaint\">fuel complaint post</a> covers what happens next, and the <a href=\"water-in-jet-fuel\">water in jet fuel post</a> covers what water looks like.</p>",
+    "",
+    "<h2>If the Color Looks Wrong</h2>",
+    "<p>A pilot who sees the wrong color in a sample is right to stop and ask. Confirm the grade on the ticket, the truck, and the nozzle with them, and involve your supervisor. A wrong color doesn't prove a misfueling, but it's never something to wave off. The <a href=\"pilot-at-fueling\">pilot at fueling post</a> covers confirming the grade together before the nozzle goes in.</p>",
+    "",
+    "<h2>Don't Take It Personally</h2>",
+    "<p>A pilot sumping your fuel is doing exactly what they should. Often the sample is clean and they're on their way. When it isn't, a calm, helpful response is what they'll remember. Treat it as a second check on your own work, not a challenge to it.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>If a pilot raises a question about the fuel, a gravity reading from the truck is useful for comparison. In <a href=\"../avgrav\">AvGrav</a>, take the reading, save it under the truck's name in <strong>Tank or Truck</strong> with a note about what the pilot found, and add a photo of both samples. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>If your notes use UTC, <a href=\"../\">AvClock</a>, from the same developer, shows UTC next to local time for any airport.</p>"
+  ]
+}
