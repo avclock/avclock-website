@@ -1,0 +1,73 @@
+{
+  "slug": "first-week-new-fbo-manager",
+  "title": "Your First Week Running an FBO's Line",
+  "description": "A practical first week for a new line service manager or lead: walk the ramp and fuel farm, read the records, meet the team, learn the airport's rules, and wait on big changes.",
+  "date": "2026-12-05",
+  "eyebrow": "FBO &middot; BUSINESS",
+  "tag": "MGR",
+  "excerpt": "Look, listen, and read before you change anything.",
+  "minutes": 4,
+  "related": [
+    "fuel-quality-audit-prep",
+    "training-records-line-techs",
+    "line-service-shift-handover"
+  ],
+  "faq": [
+    [
+      "What should a new line service manager do first?",
+      "Walk the ramp and the fuel farm, read the records, meet the team on every shift, and learn the airport's rules. Most of the first week is about understanding how things actually work before deciding what to change."
+    ],
+    [
+      "Which records should a new manager read first?",
+      "The fuel quality records (daily checks, sample results, receiving records), equipment maintenance and filter records, training records, and any open findings from past audits or inspections."
+    ],
+    [
+      "Should a new manager change procedures right away?",
+      "Only where something is unsafe or out of compliance. Otherwise, it usually helps to learn why things are done the way they are before changing them."
+    ]
+  ],
+  "body": [
+    "<p>Taking over a line service operation, whether you were promoted from within or hired from outside, comes with a lot to learn fast. The temptation is to start fixing things on day one. The first week is better spent looking, listening, and reading, so that when you do make changes, they're the right ones.</p>",
+    "<p>This is a practical way to approach it, not a rule. Every FBO is different.</p>",
+    "",
+    "<h2>Walk Everything</h2>",
+    "<ul>",
+    "  <li><strong>The ramp:</strong> parking areas, equipment storage, FOD bins, lighting, and where things actually get parked versus where they're supposed to.</li>",
+    "  <li><strong>The fuel farm:</strong> tanks, sumps, filters, gauges, signs, emergency shutoffs, and spill equipment. The <a href=\"fuel-farm-daily-check\">fuel farm daily check</a> is a good guide.</li>",
+    "  <li><strong>Every truck and dispenser:</strong> condition, markings, hoses, nozzles, and the paperwork that goes with each.</li>",
+    "</ul>",
+    "<p>Do it at different times of day, including a night shift if your FBO has one. Things look different at 5 a.m.</p>",
+    "",
+    "<h2>Read the Records</h2>",
+    "<p>The records tell you how the operation has really been running:</p>",
+    "<ul>",
+    "  <li><strong>Fuel quality records:</strong> daily checks, sample results, receiving records, and how consistently they're filled in.</li>",
+    "  <li><strong>Equipment records:</strong> maintenance, filter changes, and calibration.</li>",
+    "  <li><strong>Training records:</strong> who's trained on what, and who's due. The <a href=\"training-records-line-techs\">training records post</a> covers what good ones look like.</li>",
+    "  <li><strong>Past audits and inspections:</strong> what was found and whether it was closed out.</li>",
+    "</ul>",
+    "<p>Gaps in the records are worth noting, but don't jump to conclusions. Ask before you assume.</p>",
+    "",
+    "<h2>Do the Checks Yourself</h2>",
+    "<p>Take a few samples, run a daily check on a truck, and take a gravity reading alongside the people who do it every day. It shows you how the procedures work in practice, where the equipment is awkward, and what takes longer than it should. It also shows the team you know the job.</p>",
+    "",
+    "<h2>Meet the Team</h2>",
+    "<p>Talk to everyone, on every shift, one to one if you can. Ask what works, what doesn't, what slows them down, and what they'd fix first. Listen more than you talk, and take notes.</p>",
+    "",
+    "<h2>Learn the Airport's Rules</h2>",
+    "<p>Find out what the airport requires of your operation: fueling rules, permits, inspections, spill procedures, and who to call. At airports certificated under 14 CFR Part 139, the airport inspects its fueling agents and gets written confirmation each year that required fire safety training has been done. Meet the airport's operations staff and learn how they like to work with tenants.</p>",
+    "",
+    "<h2>Know Your Customers</h2>",
+    "<p>Find out who flies in regularly, what they usually ask for, and what they've complained about. Spend time at the front desk. The <a href=\"small-fbo-transient-traffic\">transient traffic post</a> covers the business side.</p>",
+    "",
+    "<h2>Fix What's Unsafe, Wait on the Rest</h2>",
+    "<p>If you find something unsafe or out of compliance, deal with it now. Everything else can usually wait a week or two while you learn why things are done the way they are. Some odd-looking habits have good reasons behind them. Write your list, then prioritize it once you understand the whole picture.</p>",
+    "",
+    "<h2>Set Up How You'll Stay Informed</h2>",
+    "<p>Decide how you'll know what's happening when you're not there: the shift log, the handover, and who calls you for what. The <a href=\"line-service-shift-handover\">shift handover post</a> covers making handovers useful, and the <a href=\"fuel-quality-audit-prep\">audit prep post</a> covers keeping records ready.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>If your team already uses <a href=\"../avgrav\">AvGrav</a>, its History is a quick look at how fuel checks have been going. Export the last 7 days or everything as a <strong>Spreadsheet (CSV)</strong> or <strong>Summary PDF</strong>, and you can see each reading with its time, fuel, <strong>Tank or Truck</strong>, and notes. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>If your logs use UTC, <a href=\"../\">AvClock</a>, from the same developer, shows UTC next to local time for any airport.</p>"
+  ]
+}

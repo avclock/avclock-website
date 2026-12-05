@@ -851,7 +851,8 @@
     "facts": [],
     "avgrav": "Exported readings as a quick way to see how QC has been going.",
     "avoid": "Invented management advice framed as fact.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-05"
   },
   {
     "slug": "fuel-truck-parking-overnight",
