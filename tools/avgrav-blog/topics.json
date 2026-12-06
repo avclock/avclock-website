@@ -866,7 +866,8 @@
     ],
     "avgrav": "Light: the first reading of the day saved under the truck's name.",
     "avoid": "Specific distances unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-06"
   },
   {
     "slug": "radio-calls-for-line-service",
@@ -932,6 +933,141 @@
     "facts": [],
     "avgrav": "Readings saved under each truck's name, even on busy days.",
     "avoid": "Invented traffic numbers.",
+    "status": "todo"
+  },
+  {
+    "slug": "fueling-with-passengers-aboard",
+    "title": "Fueling With Passengers Aboard: What Line Service Should Know",
+    "tag": "PAX",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "any",
+    "angle": "Asking whether anyone is aboard, following the operator's and airport's procedures, keeping exits clear, and stopping if something changes.",
+    "facts": [
+      "Verify any FAA or NFPA 407 reference on fueling with passengers aboard before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Stating when it is or isn't allowed; defer to procedures.",
+    "status": "todo"
+  },
+  {
+    "slug": "defueling-basics",
+    "title": "Defueling: When Fuel Comes Back Out",
+    "tag": "DEFL",
+    "eyebrow": "FUEL QC &middot; OPERATIONS",
+    "season": "any",
+    "angle": "Why aircraft get defueled, what happens to the fuel, keeping it separate, bonding, and records.",
+    "facts": [
+      "Verify any reference on handling defueled fuel before citing it."
+    ],
+    "avgrav": "A gravity reading on defueled fuel, saved with a note.",
+    "avoid": "Rules on returning defueled fuel to storage unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "fuel-receipt-paperwork-mistakes",
+    "title": "Common Fuel Paperwork Mistakes and How to Avoid Them",
+    "tag": "PAPR",
+    "eyebrow": "LINE SERVICE &middot; RECORDS",
+    "season": "any",
+    "angle": "Wrong units, missing tail numbers, unlabeled corrected volumes, illegible numbers, and missing signatures.",
+    "facts": [
+      "Link the fuel-tickets-done-right post rather than repeating it."
+    ],
+    "avgrav": "Net Volume @ 60&deg;F and Total Weight labeled clearly.",
+    "avoid": "Invented error statistics.",
+    "status": "todo"
+  },
+  {
+    "slug": "summer-thunderstorms-fueling",
+    "title": "Fueling and Lightning: When to Stop",
+    "tag": "STRM",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "summer",
+    "angle": "Why fueling stops when lightning is near, following the airport's lightning procedures, securing equipment, and resuming safely.",
+    "facts": [
+      "Verify any NFPA 407 or airport lightning procedure reference before citing it."
+    ],
+    "avgrav": "Light: a reading after the storm, with a note.",
+    "avoid": "Specific distances or times unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "customer-fuel-programs",
+    "title": "Contract Fuel and Fuel Cards: A Line Tech's Guide",
+    "tag": "CARD",
+    "eyebrow": "FBO &middot; BUSINESS",
+    "season": "any",
+    "angle": "What contract fuel and fuel cards are, why the ticket details matter for them, and asking the front desk when unsure.",
+    "facts": [],
+    "avgrav": "Accurate quantities on the ticket.",
+    "avoid": "Specific programs, prices, or fees.",
+    "status": "todo"
+  },
+  {
+    "slug": "sample-retention",
+    "title": "Keeping Fuel Samples: Why and How",
+    "tag": "RETN",
+    "eyebrow": "FUEL QC &middot; SAMPLING",
+    "season": "any",
+    "angle": "Why some programs retain samples, labeling, storage, and how long per the program.",
+    "facts": [
+      "Link the handling-a-fuel-complaint post."
+    ],
+    "avgrav": "A photo of the retained sample saved with the reading.",
+    "avoid": "Retention periods unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "bonding-cable-checks",
+    "title": "The Bonding Cable: A Two-Minute Daily Check",
+    "tag": "BOND",
+    "eyebrow": "LINE SERVICE &middot; EQUIPMENT",
+    "season": "any",
+    "angle": "Looking at the cable, clip, and reel, testing per procedures, and replacing damaged parts.",
+    "facts": [
+      "Link the bonding-static-fueling post rather than repeating it.",
+      "Verify any resistance check requirement before citing it."
+    ],
+    "avgrav": "Light: a note saved with the day's reading.",
+    "avoid": "Resistance values unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "new-fuel-truck-commissioning",
+    "title": "Putting a New or Returned Fuel Truck Into Service",
+    "tag": "CMSN",
+    "eyebrow": "FUEL QC &middot; EQUIPMENT",
+    "season": "any",
+    "angle": "Paperwork, markings, flushing and sampling per the manual, first gravity check, and records.",
+    "facts": [],
+    "avgrav": "A first reading saved under the truck's new name.",
+    "avoid": "Specific flushing volumes.",
+    "status": "todo"
+  },
+  {
+    "slug": "ramp-vehicle-speed",
+    "title": "Ramp Driving: Speed, Right of Way, and Aircraft",
+    "tag": "DRV",
+    "eyebrow": "FBO &middot; RAMP",
+    "season": "any",
+    "angle": "Following the airport's ramp driving rules, yielding to aircraft, watching for people, and never driving under wings.",
+    "facts": [
+      "Verify any FAA AC on ground vehicle operations before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Specific speed limits unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "year-end-fuel-records",
+    "title": "Year-End Fuel Records: Getting Them in Order",
+    "tag": "YEAR",
+    "eyebrow": "FUEL QC &middot; RECORDS",
+    "season": "any",
+    "angle": "Checking that daily, receiving, filter, and training records are complete, filing them, and noting gaps.",
+    "facts": [],
+    "avgrav": "Exporting the year's readings as a Spreadsheet (CSV) or Summary PDF.",
+    "avoid": "Legal retention periods unless verified.",
     "status": "todo"
   }
 ]
