@@ -1,0 +1,72 @@
+{
+  "slug": "fuel-truck-parking-overnight",
+  "title": "Parking Fuel Trucks Overnight",
+  "description": "Where and how to park fuel trucks overnight: the designated spot, clear of buildings and aircraft, secured and locked, and the first checks next morning.",
+  "date": "2026-12-06",
+  "eyebrow": "LINE SERVICE &middot; EQUIPMENT",
+  "tag": "PARK",
+  "excerpt": "Where the truck spends the night matters as much as where it spends the day.",
+  "minutes": 4,
+  "related": [
+    "fuel-truck-daily-check",
+    "line-service-shift-handover",
+    "fuel-tank-water-after-rain"
+  ],
+  "faq": [
+    [
+      "Where should fuel trucks be parked overnight?",
+      "In the spot your airport and FBO designate for them. NFPA 407, the standard for aircraft fuel servicing, has requirements on where fueling vehicles are parked, including distance from aircraft and buildings, and airports often add their own rules. Your procedures tell you exactly where."
+    ],
+    [
+      "Should fuel trucks be parked inside a hangar?",
+      "Follow your airport's rules, your local fire code, and your FBO's procedures. Fueling vehicle parking near buildings is covered by fire safety standards, so don't park a truck anywhere that isn't a designated spot."
+    ],
+    [
+      "What should be checked before a truck's first fueling of the day?",
+      "The truck's daily check, including the sump sample, filters, hoses, nozzles, bonding cable, emergency shutoffs, and anything that changed overnight, such as leaks, weather damage, or signs of tampering."
+    ]
+  ],
+  "body": [
+    "<p>At the end of a shift, the fuel trucks need somewhere to spend the night. It's easy to treat that as an afterthought: pull in, shut it off, walk away. But a truck full of fuel parked in the wrong place, or left unsecured, is a risk for hours with nobody watching it. Parking it right takes a minute.</p>",
+    "<p>Your airport's rules, your local fire code, and your FBO's procedures decide where and how. This post covers the basics.</p>",
+    "",
+    "<h2>Park Where You're Supposed To</h2>",
+    "<p>NFPA 407, the standard for aircraft fuel servicing, has requirements on where fueling vehicles are parked, including distance from aircraft and buildings. Airports often add their own rules and designate specific spots. Park in the designated spot every time, not wherever is closest to the door. If the usual spot is blocked, ask your supervisor where to go instead.</p>",
+    "",
+    "<h2>Keep It Clear</h2>",
+    "<ul>",
+    "  <li><strong>Away from aircraft and buildings,</strong> as your airport's rules say.</li>",
+    "  <li><strong>Not blocking</strong> exits, fire lanes, hydrants, or emergency shutoffs.</li>",
+    "  <li><strong>Pointed so it can leave</strong> without backing up, if your procedures call for it, in case it has to be moved in a hurry.</li>",
+    "  <li><strong>Away from other trucks</strong> the way your procedures say, so one problem doesn't involve them all.</li>",
+    "</ul>",
+    "",
+    "<h2>Secure the Truck</h2>",
+    "<ul>",
+    "  <li><strong>Set the parking brake,</strong> and chock it if your procedures say to.</li>",
+    "  <li><strong>Stow every hose</strong> and cap every nozzle.</li>",
+    "  <li><strong>Close and lock</strong> compartments, valves, and the cab, as your procedures say.</li>",
+    "  <li><strong>Take or store the keys</strong> where your FBO keeps them, not in the truck.</li>",
+    "  <li><strong>Bond or ground it</strong> if your procedures or the airport's rules call for it where it's parked.</li>",
+    "</ul>",
+    "",
+    "<h2>Look It Over Before You Leave</h2>",
+    "<p>Walk around the truck once more: no drips under it, no hoses left out, nothing leaning against it. If you see a leak or damage, report it before you go home, not the next morning. A note in the shift log helps the next crew. The <a href=\"line-service-shift-handover\">shift handover post</a> covers what goes in it.</p>",
+    "",
+    "<h2>Weather and the Overnight Truck</h2>",
+    "<p>Rain, snow, and freezing temperatures can all affect a parked truck. Make sure dome covers and caps are closed and sealed, and be ready for extra attention to the sumps after a storm or a freeze. The <a href=\"fuel-tank-water-after-rain\">after heavy rain post</a> covers checking for water.</p>",
+    "",
+    "<h2>Security</h2>",
+    "<p>A parked fuel truck should be hard for anyone else to move or tamper with. Locked cabs and compartments, keys put away, and good lighting where trucks are parked all help. If anything looks disturbed in the morning, report it before using the truck.</p>",
+    "",
+    "<h2>A Truck That's Out of Service</h2>",
+    "<p>If a truck is out of service at the end of the day, make that obvious to whoever comes in first. Tag it the way your procedures say, note it in the shift log, and park it where it won't be grabbed by mistake. A truck waiting on a filter change or a repair should never end up fueling the first airplane of the morning because nobody knew.</p>",
+    "",
+    "<h2>The First Check of the Day</h2>",
+    "<p>Before the truck's first fueling, do its daily check: sump sample, filters, hoses, nozzles, bonding cable, emergency shutoffs, and a walk-around for anything that changed overnight. The <a href=\"fuel-truck-daily-check\">fuel truck daily check</a> covers the full list.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>The first reading of the day is a good one to keep. In <a href=\"../avgrav\">AvGrav</a>, save it under the truck's name in <strong>Tank or Truck</strong>, with a note about anything you saw on the morning walk-around. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>For the overnight forecast before you close up, <a href=\"../\">AvClock</a>, from the same developer, shows plain-English weather at any airport.</p>"
+  ]
+}
