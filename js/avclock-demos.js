@@ -264,7 +264,25 @@
       });
       chips.appendChild(b);
     });
-    windowSel.addEventListener("change", function () { draw(); trackOnce("overlap"); });
+    // "Your own window" (2.0): pick a start and end hour; an end before
+    // the start runs past midnight, same as the app.
+    var custom = root.querySelector(".ov-custom");
+    var fromSel = root.querySelector(".ov-from"), toSel = root.querySelector(".ov-to");
+    if (custom && fromSel && toSel) {
+      for (var hh = 0; hh < 24; hh++) {
+        var label = (hh % 12 || 12) + (hh < 12 ? " AM" : " PM");
+        fromSel.add(new Option(label, String(hh)));
+        toSel.add(new Option(label, String(hh)));
+      }
+      fromSel.value = "18"; toSel.value = "21";
+      fromSel.addEventListener("change", function () { draw(); trackOnce("overlap"); });
+      toSel.addEventListener("change", function () { draw(); trackOnce("overlap"); });
+    }
+    windowSel.addEventListener("change", function () {
+      if (custom) custom.hidden = windowSel.value !== "custom";
+      draw();
+      trackOnce("overlap");
+    });
 
     function rows() {
       return [{ code: "YOU", tz: youTZ }].concat(chosen.map(hub));
@@ -280,8 +298,13 @@
       return +p.hour + (+p.minute) / 60;
     }
     function inWindow(date, tz) {
-      var w = windowSel.value === "business" ? [9, 17] : [8, 22];
       var h = localHour(date, tz);
+      if (windowSel.value === "custom" && fromSel && toSel) {
+        var a = +fromSel.value, b = +toSel.value;
+        if (a === b) return true;
+        return a < b ? (h >= a && h < b) : (h >= a || h < b);
+      }
+      var w = windowSel.value === "business" ? [9, 17] : [8, 22];
       return h >= w[0] && h < w[1];
     }
 
