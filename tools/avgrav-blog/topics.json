@@ -881,7 +881,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Phraseology rules beyond what's verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-07"
   },
   {
     "slug": "cold-weather-hydrometer-readings",

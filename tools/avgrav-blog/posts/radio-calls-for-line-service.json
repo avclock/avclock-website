@@ -1,0 +1,70 @@
+{
+  "slug": "radio-calls-for-line-service",
+  "title": "Radio Basics for Line Service",
+  "description": "Radio basics for line service: what unicom is and isn't, keeping calls short and clear, confirming fuel orders by radio, and knowing when to pick up the phone instead.",
+  "date": "2026-12-07",
+  "eyebrow": "FBO &middot; OPERATIONS",
+  "tag": "RDIO",
+  "excerpt": "Short, clear, and never pretending to be the tower.",
+  "minutes": 4,
+  "related": [
+    "pound-orders-new-line-techs",
+    "quick-turn-service",
+    "fuel-price-questions-front-desk"
+  ],
+  "faq": [
+    [
+      "What is a unicom?",
+      "The FCC describes unicoms, or aeronautical advisory stations, as land stations used to advise pilots of private aircraft about local airport conditions. They are not used to control aircraft in flight."
+    ],
+    [
+      "Does a unicom have to answer every pilot?",
+      "FCC rules say a unicom must provide service to any aircraft station on request, without discrimination, and must give impartial information about available ground services. Your FBO's procedures cover how that works day to day."
+    ],
+    [
+      "Should fuel orders be taken by radio?",
+      "A radio call is a fine way to get an order started, but confirm the details again at the airplane: the grade by name, the quantity, total or add, and the units."
+    ]
+  ],
+  "body": [
+    "<p>At many FBOs, the radio is how a crew first reaches line service: a quick call on approach asking for fuel, a car, or a parking spot. A good radio call sets up a smooth stop. A confusing one creates problems before the airplane is even on the ground.</p>",
+    "<p>Your FBO's procedures and training say how your radio is used. This post covers the basics.</p>",
+    "",
+    "<h2>What Unicom Is, and Isn't</h2>",
+    "<p>The FCC describes unicoms, formally aeronautical advisory stations, as land stations used to advise pilots of private aircraft about local airport conditions. They are not used to control aircraft in flight. That's the most important thing to understand: on unicom, you give information and arrange services. You never tell a pilot where to fly, when to take off, or when to land.</p>",
+    "<p>FCC rules also say a unicom must provide service to any aircraft station on request, without discrimination, and give impartial information about available ground services. In practice, that means answering every pilot the same way, whether or not they plan to buy fuel from you.</p>",
+    "",
+    "<h2>Keep It Short and Clear</h2>",
+    "<ul>",
+    "  <li><strong>Listen before you talk,</strong> so you don't step on another transmission.</li>",
+    "  <li><strong>Say who you're calling and who you are,</strong> the way your training says.</li>",
+    "  <li><strong>Keep it brief.</strong> The frequency is shared, and pilots near the airport may need it.</li>",
+    "  <li><strong>Speak plainly,</strong> at a steady pace, with the microphone close.</li>",
+    "  <li><strong>Don't chat.</strong> If it's going to take more than a few words, offer a phone call or talk at the airplane.</li>",
+    "</ul>",
+    "",
+    "<h2>Fuel Orders by Radio</h2>",
+    "<p>A radio call is a fine way to get an order started, but radio is easy to mishear, especially with numbers. Fifteen and fifty, or gallons and pounds, can sound alike through static and engine noise. Write down what you heard, read it back if your procedures say to, and confirm it again in person at the airplane: the grade by name, the quantity, total or add, and pounds or gallons. The <a href=\"pound-orders-new-line-techs\">pound orders guide</a> covers the questions to ask.</p>",
+    "",
+    "<h2>What Pilots Often Ask</h2>",
+    "<ul>",
+    "  <li>Whether you have their grade of fuel, and the price. The <a href=\"fuel-price-questions-front-desk\">fuel price post</a> covers answering clearly.</li>",
+    "  <li>Where to park, and whether someone will meet them.</li>",
+    "  <li>Cars, catering, hangar space, and after-hours service.</li>",
+    "</ul>",
+    "<p>Know the answers before you key the mic, or say you'll find out and call back.</p>",
+    "",
+    "<h2>When to Use the Phone Instead</h2>",
+    "<p>Anything long, complicated, or private belongs on the phone: billing questions, detailed catering orders, a complaint, or anything that would tie up the frequency. Offer a number and move the conversation off the radio.</p>",
+    "",
+    "<h2>Look After the Radio</h2>",
+    "<p>Check that the base station and any handhelds work, are charged, and are on the right frequency at the start of each shift. If the radio isn't working, let the front desk know so calls can be handled another way.</p>",
+    "",
+    "<h2>Training</h2>",
+    "<p>Nobody should talk on the FBO's radio without being shown how. Listen in with an experienced tech first, then make calls with them nearby. The <a href=\"quick-turn-service\">quick turn post</a> covers turning that first call into a smooth stop.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>The radio brings the order in. On the fuel side, <a href=\"../avgrav\">AvGrav</a> corrects a hydrometer or density reading to 60&deg;F and saves it with the time, the tank or truck, photos, and a note, for $0.99 with no subscription. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>When a crew calls in from far out, <a href=\"../\">AvClock</a>, from the same developer, shows the local time and UTC at their departure airport, and its Premium tier adds FAA ground stops and delays.</p>"
+  ]
+}
