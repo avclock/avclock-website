@@ -896,7 +896,8 @@
     ],
     "avgrav": "Correcting cold readings to 60&deg;F.",
     "avoid": "Repeating the winter-fueling post; link it.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-08"
   },
   {
     "slug": "customer-left-something-behind",

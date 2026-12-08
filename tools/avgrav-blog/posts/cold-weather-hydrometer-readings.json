@@ -1,0 +1,69 @@
+{
+  "slug": "cold-weather-hydrometer-readings",
+  "title": "Cold Mornings and Hydrometer Readings",
+  "description": "Why hydrometer readings run low on cold mornings, how a rushed thermometer reading throws off the correction, and simple habits for good readings in the cold.",
+  "date": "2026-12-08",
+  "eyebrow": "FUEL QC &middot; SEASONAL",
+  "tag": "COLD",
+  "excerpt": "A low reading on a cold morning is usually just the cold. The thermometer is where mistakes hide.",
+  "minutes": 4,
+  "related": [
+    "fuel-density-vs-temperature",
+    "hydrometer-reading-technique",
+    "winter-fueling-cold-fuel-fsii"
+  ],
+  "faq": [
+    [
+      "Why does the hydrometer read low on cold mornings?",
+      "Cold fuel is denser, and a hydrometer floats higher in denser fuel, so it shows a lower API number. Using AvGrav's math, Jet A that is 43.79 API at 60&deg;F reads about 39.6 at 10&deg;F, 40.8 at 25&deg;F, and 42.1 at 40&deg;F. Corrected, all three come back to about 43.8."
+    ],
+    [
+      "How much does a wrong temperature matter?",
+      "Quite a bit. A Jet A reading of 41.0 API at a true 25&deg;F corrects to 43.98. If a thermometer that hasn't settled says 35&deg;F instead, the same reading corrects to 43.11, almost a full degree API off."
+    ],
+    [
+      "Should you warm the sample before reading it?",
+      "Follow your procedures. The correction is designed to work at the temperature you read at, so what matters most is that the temperature you record is the sample's real temperature when you read the hydrometer."
+    ]
+  ],
+  "body": [
+    "<p>On a cold morning, the first hydrometer reading of the day can look wrong: lower than the paperwork, lower than yesterday afternoon. Usually it's just the cold. The bigger risk on cold mornings isn't the hydrometer. It's the thermometer, and how much a hurried temperature reading throws off the correction.</p>",
+    "",
+    "<h2>Why Cold Readings Run Low</h2>",
+    "<p>Cold fuel is denser, and a hydrometer floats higher in denser fuel, so it reads a lower API number. That's expected, and it's exactly what the correction to 60&deg;F handles. Using AvGrav's correction math, one batch of Jet A, 43.79 API at 60&deg;F, reads:</p>",
+    "<ul>",
+    "  <li><strong>About 39.6 API</strong> at 10&deg;F.</li>",
+    "  <li><strong>About 40.8 API</strong> at 25&deg;F.</li>",
+    "  <li><strong>About 42.1 API</strong> at 40&deg;F.</li>",
+    "</ul>",
+    "<p>Corrected, every one of those comes back to about 43.8. A low raw number on a cold morning isn't a reason for alarm by itself. The <a href=\"fuel-density-vs-temperature\">cold fuel post</a> explains why.</p>",
+    "",
+    "<h2>Where the Mistakes Hide</h2>",
+    "<p>The correction depends on the temperature you give it, and in the cold that number is easy to get wrong. A thermometer carried from a warm office, or read before it has settled in the sample, can be well off from the fuel's real temperature.</p>",
+    "<p>Here's what that does, using AvGrav's math. A Jet A sample reads 41.0 API, and its true temperature is 25&deg;F. Corrected, that's 43.98. If an unsettled thermometer says 35&deg;F instead, the same reading corrects to 43.11. A 10-degree temperature error moves the answer by almost a full degree API, enough to make good fuel look out of line with its paperwork, or to hide a real difference.</p>",
+    "",
+    "<h2>Habits for Cold Mornings</h2>",
+    "<ul>",
+    "  <li><strong>Let the thermometer settle</strong> in the sample before you read it, and read it right after the hydrometer.</li>",
+    "  <li><strong>Read the sample, not the air.</strong> The fuel can be warmer or colder than the morning feels.</li>",
+    "  <li><strong>Get out of the wind</strong> if you can. A cylinder in a cold wind keeps changing temperature while you read it.</li>",
+    "  <li><strong>Don't hold the cylinder</strong> in your hand longer than you need to, so your hand doesn't warm it.</li>",
+    "  <li><strong>Wait for bubbles to rise</strong> and the sample to stop moving before you read.</li>",
+    "  <li><strong>If the numbers look odd, read both again.</strong> It's quicker than chasing a problem that isn't there.</li>",
+    "</ul>",
+    "<p>The <a href=\"hydrometer-reading-technique\">hydrometer reading post</a> covers eye level and the meniscus, which matter just as much in the cold.</p>",
+    "",
+    "<h2>Look After the Instruments</h2>",
+    "<p>Cold, gloved hands make glass hydrometers and thermometers harder to handle. Carry them in their cases, set them down somewhere stable, and check for chips or a separated thermometer column before you use them. The <a href=\"hydrometer-thermometer-care\">hydrometer care post</a> covers what to look for.</p>",
+    "",
+    "<h2>Write Both Numbers Down Right Away</h2>",
+    "<p>Cold fingers and a cold clipboard make it tempting to remember the numbers and write them later. Don't. Write the reading and the temperature down the moment you take them, before you do anything else, and note anything about the conditions, like wind or a sample that took a while to settle.</p>",
+    "",
+    "<h2>The Fuel Side of Winter</h2>",
+    "<p>Cold mornings bring other fuel concerns too, like water and icing inhibitor. The <a href=\"winter-fueling-cold-fuel-fsii\">winter fueling post</a> covers those.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p><a href=\"../avgrav\">AvGrav</a> takes the cold out of the comparison. Enter the reading and the sample's temperature, and it gives the API at 60&deg;F, colored against the typical range for the fuel you picked, so a cold morning reading can be compared with the paperwork and with yesterday afternoon's. Save it under the <strong>Tank or Truck</strong> with a note about the conditions. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p>For the temperature at your airport before the morning checks, <a href=\"../\">AvClock</a>, from the same developer, shows plain-English weather at any airport.</p>"
+  ]
+}
