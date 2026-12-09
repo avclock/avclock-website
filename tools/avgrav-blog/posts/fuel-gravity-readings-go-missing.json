@@ -1,0 +1,65 @@
+{
+  "slug": "fuel-gravity-readings-go-missing",
+  "title": "Where Fuel Gravity Readings Go Missing",
+  "description": "Scrap paper, wet clipboards, and end-of-shift typing are where gravity readings get lost or copied wrong. What a good record holds, and how to keep it.",
+  "date": "2026-12-09",
+  "eyebrow": "FUEL QC &middot; RECORDS",
+  "tag": "LOST",
+  "excerpt": "Most gravity readings that go missing were taken. They just never made it into the log intact.",
+  "minutes": 5,
+  "related": [
+    "fuel-quality-records-line-service",
+    "fuel-quality-audit-prep",
+    "photographing-fuel-samples"
+  ],
+  "faq": [
+    [
+      "What should a fuel gravity record include?",
+      "At least the date and time, who took it, the tank or truck, the fuel grade, the observed reading, the sample temperature, and the corrected API at 60&deg;F. Your quality control manual sets the full list."
+    ],
+    [
+      "Is it a problem to copy readings into a log later?",
+      "Every copy is a chance to change a number. Writing the reading once, at the moment it's taken, and keeping that original avoids most transcription mistakes."
+    ],
+    [
+      "Can a phone app replace the paper log?",
+      "That's up to your organization's procedures. Many keep a paper or electronic log their QC manual defines, and use an app to calculate and capture readings that then feed it."
+    ]
+  ],
+  "body": [
+    "<p>Ask a line service supervisor where a missing gravity reading went and the answer is rarely that nobody took it. Someone read the hydrometer. The number was written on a glove, a fuel ticket, the back of a work order, or a clipboard that got rained on, and somewhere between the fuel farm and the log book it changed or disappeared.</p>",
+    "<p>That's annoying on an ordinary day. It's a real problem when an auditor asks for last month's receiving checks, or when a customer questions a load and the record you need is a smudged number nobody can read. Here's where readings get lost, and how to keep them.</p>",
+    "<h2>The Usual Path of a Reading</h2>",
+    "<p>On paper, one gravity check is often copied two or three times:</p>",
+    "<ol>",
+    "  <li>The tech reads the hydrometer and thermometer at the sample point and writes both numbers on whatever is in a pocket.</li>",
+    "  <li>Inside, they look up the correction to 60&deg;F and write the corrected value next to the raw one.</li>",
+    "  <li>At the end of the shift, or the end of the week, someone types the corrected values into a spreadsheet or copies them into the official log.</li>",
+    "</ol>",
+    "<p>Every step is a chance for a 3 to become an 8, for a temperature to be left off, or for the tank name to be guessed from memory. By the time the reading reaches the log, nobody can say which step changed it.</p>",
+    "<h2>Where Readings Go Missing</h2>",
+    "<ul>",
+    "  <li><strong>Weather.</strong> Rain, snow, and fuel on gloves ruin paper fast.</li>",
+    "  <li><strong>Pockets.</strong> A folded note in a jacket goes home, or through the wash.</li>",
+    "  <li><strong>Busy shifts.</strong> A quick turn comes in and the reading waits to be written up. Then it waits until tomorrow.</li>",
+    "  <li><strong>Missing context.</strong> A number with no time, tank, or temperature can't be checked later, even if it's right.</li>",
+    "  <li><strong>Handwriting.</strong> A 1 and a 7, a 4 and a 9. On a corrected gravity, one digit is the difference between normal and a question.</li>",
+    "</ul>",
+    "<h2>What a Reading Needs to Be Useful</h2>",
+    "<p>Your quality control manual decides exactly what gets recorded. A gravity reading that can stand up to questions later usually has:</p>",
+    "<ul>",
+    "  <li>The date and time, and who took it.</li>",
+    "  <li>The tank, truck, or delivery it came from.</li>",
+    "  <li>The fuel grade.</li>",
+    "  <li>The observed reading and the sample temperature, with the unit.</li>",
+    "  <li>The corrected API at 60&deg;F, and the ticket or certificate value it was compared with, for a receipt.</li>",
+    "  <li>Anything unusual: a slow-settling sample, a hazy look, a photo of the jar.</li>",
+    "</ul>",
+    "<p>The <a href=\"fuel-quality-records-line-service\">fuel records post</a> covers the wider log, and the <a href=\"photographing-fuel-samples\">sample photo post</a> covers when a picture helps.</p>",
+    "<h2>Keep the Original</h2>",
+    "<p>The simplest fix is to write each reading once, completely, at the moment it's taken, and keep that original as the record or as the source the log is filled from. Fewer copies means fewer changed numbers. When a correction has to be made, the old value should still be visible, with who changed it and when. That's what an auditor looks for, and the <a href=\"fuel-quality-audit-prep\">audit prep post</a> has the rest.</p>",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p><a href=\"../avgrav\">AvGrav</a> keeps the reading and the record together. When you enter a reading and the sample temperature, it corrects to 60&deg;F and saves the result to History on its own, with the time, the fuel, the <strong>Tank or Truck</strong> from your list in Settings, and any photos and note you add. The observed and corrected values can't be changed after saving, and edits to anything else are kept in an edit history. A star protects a reading from deletion, and <strong>Require Photo to Save</strong> is there if your procedures call for a picture. At the end of a shift or a week, export from History as a <strong>Spreadsheet (CSV)</strong> or <strong>Summary PDF</strong> for whatever log your QC manual defines. It's a reference tool and doesn't replace your QC program.</p>",
+    "<p>For the Zulu time many logs ask for, <a href=\"../\">AvClock</a>, from the same developer, keeps local time and UTC side by side for any airport.</p>"
+  ]
+}
