@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://avclockapp.com/avgrav-blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -502,6 +502,26 @@
     <loc>https://avclockapp.com/avgrav-blog/cold-weather-hydrometer-readings</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/api-gravity-math-on-the-ramp</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/fuel-gravity-readings-go-missing</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/api-gravity-check-start-to-finish</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/blog/avclock-2-0-out-now</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avclockapp.com/blog/avclock-1-9-iphone-1-6-mac-out-now</loc>

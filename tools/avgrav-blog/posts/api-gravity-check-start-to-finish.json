@@ -1,0 +1,59 @@
+{
+  "slug": "api-gravity-check-start-to-finish",
+  "title": "An API Gravity Check, Start to Finish, With AvGrav",
+  "description": "One Jet A receiving check from sample to saved record: the reading, the correction to 60°F, the ticket comparison, net gallons, weight, and the export.",
+  "date": "2026-12-09",
+  "eyebrow": "FUEL QC &middot; HOW-TO",
+  "tag": "FLOW",
+  "excerpt": "One delivery, one gravity check, from the sample jar to a record an auditor can read.",
+  "minutes": 5,
+  "related": [
+    "fuel-delivery-api-gravity-check",
+    "gross-vs-net-gallons",
+    "fuel-tickets-done-right"
+  ],
+  "faq": [
+    [
+      "What does AvGrav need for a gravity check?",
+      "The observed hydrometer reading, the sample temperature in &deg;F or &deg;C, and the fuel type. Optionally the ticket API at 60&deg;F and the volume, for the ticket comparison, net gallons, and weight."
+    ],
+    [
+      "How does AvGrav compare a reading with the delivery ticket?",
+      "Enter the ticket's API at 60&deg;F and AvGrav shows the difference from your corrected reading, checked against a tolerance you set in Settings from your own procedures."
+    ],
+    [
+      "Does AvGrav decide whether to accept a load?",
+      "No. It does the math and keeps the record. Acceptance or rejection follows your quality control manual and your fuel supplier's requirements."
+    ]
+  ],
+  "body": [
+    "<p>Fuelers tend to agree on two things about gravity checks: reading the hydrometer is quick, and everything after it is a chore. Looking up the correction, comparing with the ticket, working out net gallons, and then writing it all down somewhere it won't get lost takes longer than the check itself.</p>",
+    "<p>This post follows one Jet A delivery through a gravity check from start to finish, using AvGrav for the math and the record. Your QC manual sets the actual procedure and limits. The numbers here come from AvGrav's own correction math.</p>",
+    "<h2>The Delivery</h2>",
+    "<p>A transport arrives with Jet A. The paperwork shows the grade and an API gravity at 60&deg;F of <strong>44.0</strong>. Before unloading, your procedures call for a clear-and-bright sample and a gravity check, compared with the ticket. The <a href=\"fuel-delivery-api-gravity-check\">delivery check post</a> covers the full receiving routine.</p>",
+    "<h2>Step 1: Take the Reading</h2>",
+    "<p>Fill the cylinder, let the sample settle, and read the hydrometer at eye level. Then read the thermometer once it has settled in the sample. In this example the hydrometer reads <strong>46.0 API</strong> and the sample is <strong>85&deg;F</strong>.</p>",
+    "<h2>Step 2: Enter It</h2>",
+    "<p>In AvGrav, pick <strong>Jet A / Jet A-1</strong>, enter 46.0 and 85&deg;F, and the corrected values appear as you type:</p>",
+    "<div class=\"table-wrap\"><table>",
+    "<thead><tr><th>Value</th><th class=\"num\">Result</th></tr></thead>",
+    "<tbody>",
+    "<tr><td>API gravity at 60&deg;F</td><td class=\"num\">43.79</td></tr>",
+    "<tr><td>Specific gravity at 60&deg;F</td><td class=\"num\">0.8072</td></tr>",
+    "<tr><td>Density at 15&deg;C</td><td class=\"num\">806.8 kg/m&sup3;</td></tr>",
+    "<tr><td>Weight</td><td class=\"num\">6.722 lb/gal</td></tr>",
+    "</tbody></table></div>",
+    "<p>43.79 sits inside the typical Jet A range, so the result shows as normal. A reading outside the range for the fuel you picked shows amber or red, which is often the first sign of a wrong fuel type, a temperature in the wrong unit, or a misread hydrometer.</p>",
+    "<h2>Step 3: Compare With the Ticket</h2>",
+    "<p>Enter the ticket value, 44.0, in <strong>Ticket API @ 60&deg;F</strong>. AvGrav shows the difference, <strong>&minus;0.21</strong>, against the tolerance you set in Settings. That tolerance comes from your own procedures, not from the app. If the difference is outside it, your QC manual says what happens next.</p>",
+    "<h2>Step 4: Add the Volume</h2>",
+    "<p>If the meter on this delivery isn't temperature compensated, enter the metered volume in <strong>Fuel Volume</strong>. For 7,500 gallons at 85&deg;F, AvGrav gives a <strong>Net Volume @ 60&deg;F</strong> of about 7,404 gallons and a <strong>Total Weight</strong> of about 49,774 pounds. If your meter already corrects to 60&deg;F, turn on <strong>Already corrected to 60&deg;F</strong> instead. The <a href=\"gross-vs-net-gallons\">gross and net gallons post</a> explains the difference.</p>",
+    "<h2>Step 5: Save the Record</h2>",
+    "<p>The reading saves to History with the time and fuel. Pick the <strong>Tank or Truck</strong> it went into, add a photo of the sample jar, and type a note such as the transport carrier and ticket number. The observed and corrected values are locked once saved, and any later edit to the other fields is kept in the reading's edit history.</p>",
+    "<h2>Step 6: Export When It's Due</h2>",
+    "<p>At the end of the shift, the week, or before an audit, open History and export today, the last 7 days, or everything, as a <strong>Spreadsheet (CSV)</strong> or <strong>Summary PDF</strong>, and file it the way your QC manual says. The <a href=\"fuel-tickets-done-right\">fuel tickets post</a> covers the paperwork side.</p>",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p>That's the whole check in one place: the correction, the ticket comparison, net gallons and weight, and a record with a photo that doesn't depend on a clipboard. <a href=\"../avgrav\">AvGrav</a> runs on iPhone, iPad, and Apple Watch, so the reading can be entered at the sample point, and History syncs between the watch and the phone. It's $0.99 once, with no account, and the readings stay on your devices. It's a reference tool, not a certified instrument, and the acceptance decision stays with your QC program.</p>",
+    "<p>When the transport is running late because of weather on the road, <a href=\"../\">AvClock</a>, from the same developer, shows the time and plain-English weather at any airport, including the one you're waiting at.</p>"
+  ]
+}

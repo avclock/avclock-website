@@ -1071,5 +1071,44 @@
     "avgrav": "Exporting the year's readings as a Spreadsheet (CSV) or Summary PDF.",
     "avoid": "Legal retention periods unless verified.",
     "status": "todo"
+  },
+  {
+    "slug": "api-gravity-math-on-the-ramp",
+    "title": "Why the API Gravity Correction Trips Up Line Techs",
+    "tag": "MATH",
+    "eyebrow": "FUEL QC &middot; GRAVITY",
+    "season": "any",
+    "angle": "Reading the hydrometer is the easy part. The correction to 60°F is where checks go wrong.",
+    "facts": [],
+    "avgrav": "",
+    "avoid": "",
+    "status": "published",
+    "published": "2026-12-09"
+  },
+  {
+    "slug": "fuel-gravity-readings-go-missing",
+    "title": "Where Fuel Gravity Readings Go Missing",
+    "tag": "LOST",
+    "eyebrow": "FUEL QC &middot; RECORDS",
+    "season": "any",
+    "angle": "Most gravity readings that go missing were taken. They just never made it into the log intact.",
+    "facts": [],
+    "avgrav": "",
+    "avoid": "",
+    "status": "published",
+    "published": "2026-12-09"
+  },
+  {
+    "slug": "api-gravity-check-start-to-finish",
+    "title": "An API Gravity Check, Start to Finish, With AvGrav",
+    "tag": "FLOW",
+    "eyebrow": "FUEL QC &middot; HOW-TO",
+    "season": "any",
+    "angle": "One delivery, one gravity check, from the sample jar to a record an auditor can read.",
+    "facts": [],
+    "avgrav": "",
+    "avoid": "",
+    "status": "published",
+    "published": "2026-12-09"
   }
 ]
