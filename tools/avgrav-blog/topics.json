@@ -909,7 +909,8 @@
     "facts": [],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Legal or liability claims.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-09"
   },
   {
     "slug": "fuel-farm-security",
