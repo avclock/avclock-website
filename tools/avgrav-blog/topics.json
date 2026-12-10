@@ -924,7 +924,8 @@
     ],
     "avgrav": "A note and photo saved with the day's reading.",
     "avoid": "Security procedures that could help someone defeat them.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-10"
   },
   {
     "slug": "peak-day-planning",
