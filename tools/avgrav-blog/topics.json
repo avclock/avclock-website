@@ -937,7 +937,8 @@
     "facts": [],
     "avgrav": "Readings saved under each truck's name, even on busy days.",
     "avoid": "Invented traffic numbers.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-11"
   },
   {
     "slug": "fueling-with-passengers-aboard",
