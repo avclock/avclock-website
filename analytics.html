@@ -401,7 +401,9 @@
         line(c, "App Store sales", "not connected");
       }
       var a = apps[p.name];
-      if (a && !a.missing) {
+      if (a && a.unavailable) {
+        line(c, "Store listing", "Apple didn't answer today");
+      } else if (a && !a.missing) {
         line(c, "Ratings", a.ratings + (a.stars ? " (" + fmt(a.stars) + " stars)" : ""));
         line(c, "Version", a.version + (a.price ? ", " + a.price : ""));
       }

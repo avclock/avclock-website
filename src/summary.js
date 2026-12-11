@@ -139,11 +139,34 @@ async function collectSites(env, today) {
 
 // ---------- public App Store and Chrome Web Store ----------
 
+// Apple's lookup sometimes answers a Worker with an empty body (seen
+// 2026-12-10: "Unexpected end of JSON input" blanked every app). Each app
+// is tried twice and reported on its own, so one bad answer only marks
+// that app as unavailable for the day.
+async function lookupApp(id) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await fetch(`https://itunes.apple.com/lookup?id=${id}&country=us`, {
+        headers: { accept: "application/json", "user-agent": "avclockapp.com dashboard" }
+      });
+      const text = await r.text();
+      if (r.ok && text.trim()) return JSON.parse(text);
+    } catch (e) {
+      // try again once, then give up for this app
+    }
+    await new Promise((done) => setTimeout(done, 1500));
+  }
+  return null;
+}
+
 async function collectApps() {
   const out = {};
   for (const app of APPS) {
-    const r = await fetch(`https://itunes.apple.com/lookup?id=${app.id}&country=us`);
-    const j = await r.json();
+    const j = await lookupApp(app.id);
+    if (!j) {
+      out[app.name] = { unavailable: true };
+      continue;
+    }
     const x = (j.results || [])[0];
     out[app.name] = x
       ? { version: x.version, ratings: x.userRatingCount || 0, stars: x.averageUserRating || null, price: x.formattedPrice || null, released: x.currentVersionReleaseDate || null }
