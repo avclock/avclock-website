@@ -48,6 +48,8 @@
   .glance-row .d { font-family: var(--mono); font-size: 12px; margin-left: 6px; }
   .glance-row .d.up { color: var(--vfr); }
   .glance-row .d.down { color: var(--amber); }
+  .export-btn { margin-top: 10px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line, rgba(255,255,255,.18)); background: transparent; color: inherit; font: inherit; font-size: 13px; cursor: pointer; }
+  .export-btn:disabled { opacity: .6; cursor: default; }
   .glance-alerts { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
   .glance-alert { border-left: 3px solid var(--amber); background: var(--panel); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 13.5px; color: var(--muted); }
   .glance-alert.info { border-left-color: var(--beacon); }
@@ -71,6 +73,7 @@
       <p>Downloads, sales, store listings, Google search, and site visits for every app, gathered once a day by the site's Worker (<code>src/summary.js</code>). Each line is the last 7 days, with the 7 days before in brackets.</p>
     </div>
     <div class="refresh-note" id="glance-updated">loading&hellip;</div>
+    <button type="button" class="export-btn" id="export-all">Download all numbers (JSON)</button>
     <div class="glance-alerts" id="glance-alerts"></div>
     <div class="glance-grid" id="glance-products"></div>
     <div class="glance-grid" id="glance-sites"></div>
@@ -478,6 +481,32 @@
     .then(function (r) { return r.json(); })
     .then(render)
     .catch(function () { document.getElementById("glance-updated").textContent = "Couldn't load the summary."; });
+
+  // One file with everything on this page (the daily summary and the
+  // live site counts), to hand to an assistant or keep as a snapshot.
+  // Only the business's own numbers; nothing about individual visitors.
+  var exportBtn = document.getElementById("export-all");
+  exportBtn.addEventListener("click", function () {
+    exportBtn.disabled = true;
+    exportBtn.textContent = "Gathering\u2026";
+    function grab(url) {
+      return fetch(url, { cache: "no-store" })
+        .then(function (r) { return r.json(); })
+        .catch(function (e) { return { error: String(e) }; });
+    }
+    Promise.all([grab("/api/stats?summary=1"), grab("/api/stats")]).then(function (parts) {
+      var data = { exportedAt: new Date().toISOString(), summary: parts[0], site: parts[1] };
+      var blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "avclockapp-analytics-" + data.exportedAt.slice(0, 10) + ".json";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      exportBtn.disabled = false;
+      exportBtn.textContent = "Download all numbers (JSON)";
+    });
+  });
 })();
 </script>
 </body>
