@@ -967,7 +967,8 @@
     ],
     "avgrav": "A gravity reading on defueled fuel, saved with a note.",
     "avoid": "Rules on returning defueled fuel to storage unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-13"
   },
   {
     "slug": "fuel-receipt-paperwork-mistakes",
