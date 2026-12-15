@@ -1009,7 +1009,8 @@
     "facts": [],
     "avgrav": "Accurate quantities on the ticket.",
     "avoid": "Specific programs, prices, or fees.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-15"
   },
   {
     "slug": "sample-retention",
