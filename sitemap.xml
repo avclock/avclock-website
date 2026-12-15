@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://avclockapp.com/avgrav-blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,6 +546,11 @@
   <url>
     <loc>https://avclockapp.com/avgrav-blog/fuel-receipt-paperwork-mistakes</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/customer-fuel-programs</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
