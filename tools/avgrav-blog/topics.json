@@ -1024,7 +1024,8 @@
     ],
     "avgrav": "A photo of the retained sample saved with the reading.",
     "avoid": "Retention periods unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-16"
   },
   {
     "slug": "bonding-cable-checks",
@@ -1117,5 +1118,139 @@
     "avoid": "",
     "status": "published",
     "published": "2026-12-09"
+  },
+  {
+    "slug": "fuel-truck-backing",
+    "title": "Backing a Fuel Truck: Spotters and Slow Speed",
+    "tag": "BACK",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "any",
+    "angle": "Why backing is when trucks hit things, using a spotter, agreed signals, walking around first, and stopping when you lose sight of the spotter.",
+    "facts": [
+      "Verify any statistic or standard on backing before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Invented accident details or statistics.",
+    "status": "todo"
+  },
+  {
+    "slug": "hangar-door-safety",
+    "title": "Hangar Doors: Opening and Closing Safely",
+    "tag": "DOOR",
+    "eyebrow": "FBO &middot; FACILITIES",
+    "season": "any",
+    "angle": "Checking the path, watching wingtips and tails, people and equipment in the door's path, wind, and reporting door problems.",
+    "facts": [],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Specific door models or maintenance procedures.",
+    "status": "todo"
+  },
+  {
+    "slug": "greeting-arriving-crews",
+    "title": "Greeting an Arriving Crew: The First Two Minutes",
+    "tag": "HELO",
+    "eyebrow": "FBO &middot; SERVICE",
+    "season": "any",
+    "angle": "Being ready before the aircraft stops, safety first at shutdown, a friendly hello, asking about fuel and services, and passing it to the desk.",
+    "facts": [],
+    "avgrav": "Getting the fuel order right from the first conversation.",
+    "avoid": "Scripts that sound canned.",
+    "status": "todo"
+  },
+  {
+    "slug": "chocks-and-cones",
+    "title": "Chocks and Cones: Small Things That Matter",
+    "tag": "CHCK",
+    "eyebrow": "RAMP &middot; OPERATIONS",
+    "season": "any",
+    "angle": "When chocks go in and come out, coning wingtips and engines, keeping them in good shape, and not leaving them behind as FOD.",
+    "facts": [
+      "Verify any manufacturer or industry guidance on cone placement before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Stating placements as rules; defer to operator and FBO procedures.",
+    "status": "todo"
+  },
+  {
+    "slug": "lav-and-water-service",
+    "title": "Lav and Water Service: Keeping the Two Apart",
+    "tag": "LAVS",
+    "eyebrow": "LINE SERVICE &middot; SERVICES",
+    "season": "any",
+    "angle": "Why lav and potable water equipment stay separate, cleanliness, labeling carts, gloves, and records.",
+    "facts": [
+      "Verify any FAA or EPA reference on aircraft drinking water before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Detailed sanitation procedures unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "tug-towbar-checks",
+    "title": "Tug and Towbar Checks Before the First Tow",
+    "tag": "TUGS",
+    "eyebrow": "RAMP &middot; EQUIPMENT",
+    "season": "any",
+    "angle": "A walkaround of the tug, the right towbar and shear pins for the aircraft, brakes and lights, and reporting problems.",
+    "facts": [
+      "Verify any shear pin or towbar guidance before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Aircraft-specific towing limits; link the towing-wing-walkers post.",
+    "status": "todo"
+  },
+  {
+    "slug": "jet-blast-prop-wash",
+    "title": "Jet Blast and Prop Wash: Respecting the Air Behind",
+    "tag": "BLST",
+    "eyebrow": "RAMP &middot; SAFETY",
+    "season": "any",
+    "angle": "Staying clear behind running engines, parking so blast doesn't hit people or equipment, loose items, and communicating with crews before start.",
+    "facts": [
+      "Verify any FAA or manufacturer blast distances before citing them."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Specific distances unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "fuel-farm-labels-markings",
+    "title": "Labels and Markings at the Fuel Farm",
+    "tag": "MARK",
+    "eyebrow": "FUEL QC &middot; FARM",
+    "season": "any",
+    "angle": "Why grade markings on tanks, pipes, trucks, and nozzles matter, keeping them readable, and reporting worn or missing ones.",
+    "facts": [
+      "Verify any API or EI standard on grade identification color coding before citing it."
+    ],
+    "avgrav": "A note and photo saved with the day's reading.",
+    "avoid": "Stating colors or codes unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "wind-on-the-ramp",
+    "title": "Wind on the Ramp: Doors, Stairs, and Loose Gear",
+    "tag": "WIND",
+    "eyebrow": "RAMP &middot; WEATHER",
+    "season": "any",
+    "angle": "Securing loose items, aircraft doors and airstairs in wind, tie-downs, gusts during towing, and when to wait.",
+    "facts": [
+      "Verify any wind limits before citing them; defer to manufacturer and FBO procedures."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Specific wind limits unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "after-hours-callouts",
+    "title": "After-Hours Call-Outs: Getting It Right",
+    "tag": "CALL",
+    "eyebrow": "FBO &middot; OPERATIONS",
+    "season": "any",
+    "angle": "Confirming the request, arrival time and fuel, working alone safely, the same QC checks at night, and leaving notes for the morning shift.",
+    "facts": [],
+    "avgrav": "Readings saved with the time, even at 2 a.m.",
+    "avoid": "Call-out fees or pricing.",
+    "status": "todo"
   }
 ]
