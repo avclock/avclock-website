@@ -1040,7 +1040,8 @@
     ],
     "avgrav": "Light: a note saved with the day's reading.",
     "avoid": "Resistance values unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-17"
   },
   {
     "slug": "new-fuel-truck-commissioning",
