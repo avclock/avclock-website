@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://avclockapp.com/avgrav-blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -561,6 +561,11 @@
   <url>
     <loc>https://avclockapp.com/avgrav-blog/bonding-cable-checks</loc>
     <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/new-fuel-truck-commissioning</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
