@@ -1053,7 +1053,8 @@
     "facts": [],
     "avgrav": "A first reading saved under the truck's new name.",
     "avoid": "Specific flushing volumes.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-18"
   },
   {
     "slug": "ramp-vehicle-speed",
