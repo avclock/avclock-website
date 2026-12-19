@@ -1068,7 +1068,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Specific speed limits unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-19"
   },
   {
     "slug": "year-end-fuel-records",
