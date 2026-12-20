@@ -1081,7 +1081,8 @@
     "facts": [],
     "avgrav": "Exporting the year's readings as a Spreadsheet (CSV) or Summary PDF.",
     "avoid": "Legal retention periods unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-20"
   },
   {
     "slug": "api-gravity-math-on-the-ramp",
