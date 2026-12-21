@@ -1135,7 +1135,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Invented accident details or statistics.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-21"
   },
   {
     "slug": "hangar-door-safety",
