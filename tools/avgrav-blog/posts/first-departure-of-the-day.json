@@ -1,0 +1,68 @@
+{
+  "slug": "first-departure-of-the-day",
+  "title": "The 6 a.m. Departure: Fueling the First Flight Out",
+  "description": "How line service gets ready for an early departure: confirming the order the night before, truck and fuel checks before dawn, and a ticket ready for the crew.",
+  "date": "2026-12-22",
+  "eyebrow": "LINE SERVICE &middot; OPERATIONS",
+  "tag": "DAWN",
+  "excerpt": "Work backward from the departure time, and settle the order the night before.",
+  "minutes": 4,
+  "related": [
+    "line-service-shift-handover",
+    "fuel-truck-daily-check",
+    "cold-weather-hydrometer-readings"
+  ],
+  "faq": [
+    [
+      "How early should line service start for a 6 a.m. departure?",
+      "Work backward from when the crew wants the airplane ready, not from the departure time. Add up the truck checks, the fueling, any other services, and some room for a problem. The total depends on your FBO, the airplane, and the weather."
+    ],
+    [
+      "Should you fuel the night before an early departure?",
+      "That's the crew's or operator's decision. Fueling the night before takes work out of the morning, but some crews wait for a final fuel number or have other reasons to hold off. Ask, write the answer down, and tell the morning shift."
+    ],
+    [
+      "What should the night shift leave for the morning shift?",
+      "The tail number, where it's parked, the departure time and its time zone, the fuel order with grade and quantity, any other services, what's already done, and a phone number for the crew."
+    ]
+  ],
+  "body": [
+    "<p>Passengers on an early flight are told to show up two hours ahead. The people fueling the airplane have their own version of that math, and it starts the evening before.</p>",
+    "<p>An early departure leaves little room to fix a surprise. There may be one person on shift, no mechanic on the field yet, and a crew that wants to leave on time. Most of what makes it go well is settled before anyone goes home.</p>",
+    "",
+    "<h2>Settle the Order the Night Before</h2>",
+    "<p>Talk to the crew when they arrive, or call before the evening shift ends. Get the answers in writing:</p>",
+    "<ul>",
+    "  <li><strong>Departure time, and whose clock it's on.</strong> A crew may say 1200 and mean Zulu. In a U.S. winter, that's 7 a.m. Eastern and 5 a.m. Mountain. Write down the local time, and say it back.</li>",
+    "  <li><strong>When they want the airplane ready.</strong> This is the time you're working to, and it's earlier than the departure.</li>",
+    "  <li><strong>Fuel:</strong> the grade by name, the quantity, total or add, and pounds or gallons. The <a href=\"pound-orders-new-line-techs\">pound orders guide</a> covers the questions.</li>",
+    "  <li><strong>Fuel tonight or in the morning?</strong> That's the crew's call. Some want it done, and others wait for a final number.</li>",
+    "  <li><strong>Everything else:</strong> ground power, lav, water, catering, ice, a tow out of the hangar.</li>",
+    "  <li><strong>A phone number</strong> that someone will answer at 4 a.m.</li>",
+    "</ul>",
+    "<p>Then make sure the morning shift gets all of it. The <a href=\"line-service-shift-handover\">shift handover post</a> covers how to pass it on so nothing depends on memory.</p>",
+    "",
+    "<h2>Work Backward</h2>",
+    "<p>Start from the time the crew wants the airplane ready and subtract each job: fueling, other services, any towing, the truck checks, and opening up. Then add room for one thing going wrong. That gives you the start time.</p>",
+    "<p>If two early departures want the same truck, you want to find that out the night before. Decide the order then, and tell both crews what to expect.</p>",
+    "",
+    "<h2>The Checks Don't Get Shorter</h2>",
+    "<p>The first fueling of the day depends on the first checks of the day. Fuel has been sitting overnight, which gives water time to settle, so sump samples matter. Do the checks your manual calls for before the truck goes to the airplane, not after.</p>",
+    "<ul>",
+    "  <li><strong>The truck:</strong> the full daily check, as your procedures set it out. The <a href=\"fuel-truck-daily-check\">truck check guide</a> covers the usual items.</li>",
+    "  <li><strong>The sample:</strong> use a clear jar and good light. If you can't see well enough to call it, get better light before you decide.</li>",
+    "  <li><strong>The gravity reading:</strong> if your procedures call for one, read the temperature with it. Early mornings are often the coldest part of the day, and an uncorrected reading taken in the cold will be off.</li>",
+    "</ul>",
+    "<p>If a check fails, the truck waits, even with a crew standing there. Your procedures say who to call. Have that number ready before you need it.</p>",
+    "",
+    "<h2>Look for Frost and Ice</h2>",
+    "<p>In cold weather, an airplane that sat outside can have frost or ice on it by morning. Clearing it is the crew's decision, but tell them as soon as you see it. Deicing takes time, and finding out at the scheduled departure helps nobody. Watch your own footing too: the ramp can be slick in the same conditions.</p>",
+    "",
+    "<h2>Have the Ticket Ready</h2>",
+    "<p>The crew arrives with their own list. Have the ticket done, with the grade, the quantity, and the weight clearly labeled, and tell them what's finished and what isn't. If anything looked wrong while you were at the airplane, say so first.</p>",
+    "",
+    "<h2>Where AvGrav Fits</h2>",
+    "<p><a href=\"../avgrav\">AvGrav</a> corrects a hydrometer reading to 60&deg;F in seconds, on an iPhone or Apple Watch. Enter the gallons in <strong>Fuel Volume</strong> and it gives <strong>Total Weight</strong> in pounds or kilograms for the ticket. Each reading saves to History with the time and the <strong>Tank or Truck</strong>, so the day shift can see what was checked before they came in. It's a reference tool, not a replacement for your QC program.</p>",
+    "<p><a href=\"../\">AvClock</a>, from the same developer, helps with the other half of an early departure: it shows local time and Zulu for any airport, which settles what 1200 means. If you're the one catching the flight, it also has a guide to <a href=\"../blog/what-time-to-be-at-airport-early-flight\">when to be at the airport for a 5 or 6 a.m. departure</a>.</p>"
+  ]
+}

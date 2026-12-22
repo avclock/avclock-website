@@ -1258,5 +1258,18 @@
     "avgrav": "Readings saved with the time, even at 2 a.m.",
     "avoid": "Call-out fees or pricing.",
     "status": "todo"
+  },
+  {
+    "slug": "first-departure-of-the-day",
+    "title": "The 6 a.m. Departure: Fueling the First Flight Out",
+    "tag": "DAWN",
+    "eyebrow": "LINE SERVICE &middot; OPERATIONS",
+    "season": "any",
+    "angle": "Settling the order the night before, working backward from the ready time, and doing the first checks of the day in full.",
+    "facts": [],
+    "avgrav": "Weight for the ticket; readings saved with the time for the day shift.",
+    "avoid": "Fixed lead times or check intervals.",
+    "status": "published",
+    "published": "2026-12-22"
   }
 ]
