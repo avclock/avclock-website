@@ -1176,7 +1176,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Stating placements as rules; defer to operator and FBO procedures.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-24"
   },
   {
     "slug": "lav-and-water-service",
