@@ -1191,7 +1191,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Detailed sanitation procedures unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-25"
   },
   {
     "slug": "tug-towbar-checks",
