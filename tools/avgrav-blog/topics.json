@@ -1206,7 +1206,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Aircraft-specific towing limits; link the towing-wing-walkers post.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-26"
   },
   {
     "slug": "jet-blast-prop-wash",
@@ -1274,5 +1275,142 @@
     "avoid": "Fixed lead times or check intervals.",
     "status": "published",
     "published": "2026-12-22"
+  },
+  {
+    "slug": "gravity-reading-out-of-range",
+    "title": "When a Gravity Reading Is Out of Range",
+    "tag": "RNGE",
+    "eyebrow": "FUEL QC &middot; TESTING",
+    "season": "any",
+    "angle": "What to do when a corrected reading falls outside the typical range for the grade: recheck technique, temperature, and equipment, stop and report, and never guess.",
+    "facts": [
+      "Use AvGrav's typical ranges from the README; compute examples with avgrav-math.js."
+    ],
+    "avgrav": "The result colored against the typical range for the fuel picked, and the saved reading.",
+    "avoid": "Telling readers a reading is acceptable; defer to their QC program.",
+    "status": "todo"
+  },
+  {
+    "slug": "fire-extinguisher-checks",
+    "title": "Fire Extinguishers on the Ramp: The Quick Look",
+    "tag": "FIRE",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "any",
+    "angle": "Where extinguishers are kept, the quick visual check, what to look for, and reporting one that's missing or used.",
+    "facts": [
+      "Verify any NFPA 10 inspection interval before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Teaching firefighting technique.",
+    "status": "todo"
+  },
+  {
+    "slug": "front-desk-phone",
+    "title": "Answering the FBO Phone Well",
+    "tag": "PHON",
+    "eyebrow": "FBO &middot; SERVICE",
+    "season": "any",
+    "angle": "Answering promptly, taking complete messages, fuel and arrival details, handing off to the ramp, and calling back.",
+    "facts": [],
+    "avgrav": "Getting fuel quantities and units right from the first call.",
+    "avoid": "Scripts that sound canned.",
+    "status": "todo"
+  },
+  {
+    "slug": "fuel-sample-disposal",
+    "title": "What Happens to Fuel Samples Afterward",
+    "tag": "DISP",
+    "eyebrow": "FUEL QC &middot; SAMPLING",
+    "season": "any",
+    "angle": "Returning clean samples where procedures allow, handling contaminated samples and waste fuel, labeled containers, and records.",
+    "facts": [
+      "Verify any EPA or fire code reference on waste fuel before citing it."
+    ],
+    "avgrav": "A note on the reading about where the sample went.",
+    "avoid": "Disposal rules unless verified; defer to FBO procedures and local rules.",
+    "status": "todo"
+  },
+  {
+    "slug": "line-tech-fatigue",
+    "title": "Long Shifts and Fatigue on the Line",
+    "tag": "TIRD",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "any",
+    "angle": "Recognizing fatigue, breaks, speaking up, extra care on repetitive tasks, and handovers at the end of a long shift.",
+    "facts": [
+      "Verify any FAA or research reference on fatigue before citing it."
+    ],
+    "avgrav": "Readings saved with the time, so a tired shift's records are still complete.",
+    "avoid": "Medical advice or invented statistics.",
+    "status": "todo"
+  },
+  {
+    "slug": "aircraft-tie-downs",
+    "title": "Tie-Downs: Securing Parked Aircraft",
+    "tag": "TIES",
+    "eyebrow": "RAMP &middot; OPERATIONS",
+    "season": "any",
+    "angle": "When aircraft get tied down, checking ropes and anchors, following the operator's guidance, wind forecasts, and removing tie-downs before departure.",
+    "facts": [
+      "Verify any FAA reference on tie-downs before citing it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Specific knots or tie-down limits unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "fuel-additives-overview",
+    "title": "Fuel Additives: What Line Techs Should Know",
+    "tag": "ADDV",
+    "eyebrow": "FUEL QC &middot; FUEL",
+    "season": "any",
+    "angle": "What additives are, why some fuel comes with them and some gets them injected, following supplier and operator instructions, and records.",
+    "facts": [
+      "Verify any ASTM or supplier reference on approved additives before citing it.",
+      "Link winter-fueling-cold-fuel-fsii instead of repeating FSII."
+    ],
+    "avgrav": "A gravity reading saved with a note about any additive.",
+    "avoid": "Additive ratios or brand names unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "spill-kit-checks",
+    "title": "Spill Kits: Stocked, Close, and Ready",
+    "tag": "KITS",
+    "eyebrow": "LINE SERVICE &middot; SAFETY",
+    "season": "any",
+    "angle": "Where spill kits are kept, checking contents, restocking after use, and knowing where the nearest one is before you need it.",
+    "facts": [
+      "Link fuel-spill-first-minutes rather than repeating it."
+    ],
+    "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
+    "avoid": "Spill reporting thresholds unless verified.",
+    "status": "todo"
+  },
+  {
+    "slug": "end-of-shift-closeout",
+    "title": "Closing Out the Shift: Trucks, Logs, and Keys",
+    "tag": "CLSE",
+    "eyebrow": "LINE SERVICE &middot; OPERATIONS",
+    "season": "any",
+    "angle": "Parking and securing trucks, finishing logs and tickets, returning keys and radios, tidying the ramp, and a clean handover.",
+    "facts": [
+      "Link line-service-shift-handover and fuel-truck-parking-overnight."
+    ],
+    "avgrav": "The day's readings exported or checked before leaving.",
+    "avoid": "Repeating the handover post.",
+    "status": "todo"
+  },
+  {
+    "slug": "fuel-delivery-scheduling",
+    "title": "Scheduling Fuel Deliveries Around a Busy Ramp",
+    "tag": "SCHD",
+    "eyebrow": "FBO &middot; OPERATIONS",
+    "season": "any",
+    "angle": "Knowing tank levels, ordering ahead, timing deliveries away from peak hours, coordinating with the carrier, and planning for weather.",
+    "facts": [],
+    "avgrav": "The receipt reading saved under the tank's name.",
+    "avoid": "Supplier names, prices, or lead times.",
+    "status": "todo"
   }
 ]

@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://avclockapp.com/avgrav-blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
   <url>
     <loc>https://avclockapp.com/avgrav-blog/lav-and-water-service</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/tug-towbar-checks</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
