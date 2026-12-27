@@ -35,13 +35,13 @@
   <div class="container">
     <article class="legal">
       <h1>Privacy Policy — AvClock</h1>
-      <p class="updated">Last updated: December 7, 2026</p>
+      <p class="updated">Last updated: December 27, 2026</p>
 
       <p>This policy explains what information the AvClock app (for iPhone, iPad, Mac, and Apple Watch, including its widgets) and the avclockapp.com website handle, and what happens to it. AvClock is run by an independent developer operating as AvClock ("we," "us").</p>
       <p><strong>The short version:</strong> the App has no accounts, no analytics, and no advertising, and it never sends your personal information to us. The website keeps simple, anonymous visit counts. If you email us, we receive your email. We do not sell or share personal information, and we never use it for advertising.</p>
 
       <h2>Information we collect</h2>
-      <p><strong>Through the App: none, on our end.</strong> The App does not transmit any personal or device information to us. It has no user accounts, analytics, crash reporting, or advertising. Location is processed only on your device (see Location, below) and is never sent to us or to anyone else, including in the Home Screen widgets.</p>
+      <p><strong>Through the App: none, on our end.</strong> The App does not transmit any personal or device information to us. It has no user accounts, analytics, crash reporting, or advertising. Location is processed only on your device (see Location, below) and is never sent to us or to anyone else, including in the Home Screen widgets. When the App fetches the public information described below, the service it asks sees your device's IP address, as it would with any internet request. We never receive it.</p>
       <p><strong>Through the website:</strong> anonymous, aggregate visit counts, described under "This website" below.</p>
       <p><strong>When you contact us:</strong> whatever you choose to include in your email, described under "Email and support" below.</p>
 
@@ -56,6 +56,9 @@
 
       <h2>Airport status data</h2>
       <p>When you view an airport's status, the app fetches the FAA's public National Airspace System status feed and the FAA Command Center's public advisory list, which is how a nationwide ground stop is announced. Neither request is airport-specific: the advisory request carries only the date, and no airport code or other information about you is sent. Airport amenity information is bundled with the app / cached on-device and involves no network request at all.</p>
+
+      <h2>Airport list and sale updates</h2>
+      <p>The App comes with its airport and heliport list. From time to time it checks a public file on GitHub for a newer list and downloads it if there is one, and on iPhone and iPad it reads a small file there that says whether Premium is on sale. These files are the same for everyone. The requests carry no account, no identifier, no location, and none of your saved airports; GitHub receives your device's IP address with them, under GitHub's own privacy statement.</p>
 
       <h2>My Flights</h2>
       <p>My Flights lets you manually enter your own flight information (airline, flight number, airports, date and time, notes). This is entirely local: stored only on your device, never transmitted to us or anyone else. It is not live flight tracking. If you choose to add a flight to your calendar, the app requests calendar access and creates an event using Apple's EventKit framework; this only happens for flights you explicitly choose to add, and calendar access is governed by iOS's own permission system, which you can revoke at any time in Settings.</p>
