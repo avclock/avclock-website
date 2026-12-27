@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6780675251">
+
+<title>Free Airport Clock Widget for Your Website (Local and Zulu Time)</title>
+<meta name="description" content="A free airport clock for your website. Pick up to six airports, copy one line of code, and show their local time next to Zulu. No account, no ads, and no tracking of your visitors.">
+<link rel="canonical" href="https://avclockapp.com/airport-clock">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Airport Clock for Your Website">
+<meta property="og:description" content="A free airport clock for your website. Pick up to six airports, copy one line of code, and show their local time next to Zulu. No account, no ads, and no tracking of your visitors.">
+<meta property="og:url" content="https://avclockapp.com/airport-clock">
+<meta property="og:image" content="https://avclockapp.com/images/og-avclock.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="images/app-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="images/app-icon.png">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Airport clock for websites",
+  "url": "https://avclockapp.com/airport-clock",
+  "description": "A free airport clock for your website. Pick up to six airports, copy one line of code, and show their local time next to Zulu. No account, no ads, and no tracking of your visitors.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for any website, including a business. There's no account and no limit on visitors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it track my visitors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The clock has no analytics, ads, or cookies. Like any page on the web, it loads from our host, Cloudflare, which sees the request."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to keep the link?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The small \"Clock by AvClock\" line is part of the clock. It's how people find the app, and it's the only thing I ask for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it handle daylight saving time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It uses the time zone database in your visitor's browser, so the clocks change on the right day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it to plan flights?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It's for reference only, and it depends on the clock of the device it's shown on. Check official sources for anything operational."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <a class="brand" href="">
+      <img src="images/icons/avclock-64.webp" alt="AvClock app icon">
+      AvClock
+    </a>
+    <div class="nav-links">
+      <a href="#free">Free</a>
+      <a href="#premium">Premium</a>
+      <a href="blog/">Blog</a>
+      <a href="airport-time/">Airport times</a>
+      <a href="support">Support</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section>
+  <div class="container">
+    <article class="post">
+      <div class="label-caps" style="color:var(--amber);margin-bottom:14px;">FREE FOR ANY WEBSITE</div>
+      <h1>An airport clock for your website</h1>
+      <p>For FBOs, flight schools, flying clubs, and travel pages: local time at your airports, next to Zulu. Pick up to six, then paste one line of code into your page.</p>
+
+      <div class="apt-clock ec-tool" id="ec">
+        <div class="try-search">
+          <label class="label-caps" for="ec-q">Add an airport</label>
+          <input id="ec-q" type="text" autocomplete="off" spellcheck="false" placeholder="Code, city, or airport name" role="combobox" aria-expanded="false" aria-controls="ec-found" aria-autocomplete="list">
+          <ul class="try-results" id="ec-found" role="listbox" hidden></ul>
+          <p class="try-status" id="ec-status" role="status">Up to six airports.</p>
+        </div>
+        <ul class="ec-chips" id="ec-chips" aria-label="Airports in your clock"></ul>
+        <div class="ec-opts">
+          <label><input type="checkbox" id="ec-h24"> 24-hour local time</label>
+          <label><input type="checkbox" id="ec-light"> Light background</label>
+        </div>
+        <div class="ec-view"><iframe id="ec-frame" title="Preview of your airport clock" loading="lazy" style="border:0;width:100%;max-width:420px;height:190px"></iframe></div>
+        <label class="label-caps" for="ec-code">Code for your page</label>
+        <textarea id="ec-code" readonly rows="4" spellcheck="false"></textarea>
+        <button class="store-badge" type="button" id="ec-copy">Copy the code</button>
+      </div>
+      <noscript><p>Choosing airports needs JavaScript turned on.</p></noscript>
+
+      <h2>Where to paste it</h2>
+      <ul>
+        <li><strong>WordPress:</strong> add a Custom HTML block and paste the code.</li>
+        <li><strong>Squarespace, Wix, and similar:</strong> add an embed or custom code block. Some plans don't include one.</li>
+        <li><strong>Your own HTML:</strong> put it anywhere in the page.</li>
+      </ul>
+
+      <div class="callout">
+        <p style="margin:0;">AvClock is the same idea on your own screens: every airport you follow next to Zulu, with plain-English weather, free on iPhone, iPad, Mac, and Apple Watch.</p>
+      </div>
+
+      <h2>Common questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Is it really free?</summary><p>Yes, for any website, including a business. There's no account and no limit on visitors.</p></details>
+        <details class="faq-item"><summary>Does it track my visitors?</summary><p>No. The clock has no analytics, ads, or cookies. Like any page on the web, it loads from our host, Cloudflare, which sees the request.</p></details>
+        <details class="faq-item"><summary>Do I have to keep the link?</summary><p>The small "Clock by AvClock" line is part of the clock. It's how people find the app, and it's the only thing I ask for.</p></details>
+        <details class="faq-item"><summary>Does it handle daylight saving time?</summary><p>Yes. It uses the time zone database in your visitor's browser, so the clocks change on the right day.</p></details>
+        <details class="faq-item"><summary>Can I use it to plan flights?</summary><p>No. It's for reference only, and it depends on the clock of the device it's shown on. Check official sources for anything operational.</p></details>
+      </div>
+      <p class="disclaimer">AvClock and this clock are for reference only, not for navigation or flight planning.</p>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <a class="brand" href="">
+        <img src="images/icons/avclock-64.webp" alt="AvClock app icon">
+        AvClock
+      </a>
+      <div class="footer-links">
+        <a href="blog/">Blog</a>
+        <a href="airport-time/">Airport times</a>
+        <a href="support">Support</a>
+        <a href="credits">Credits</a>
+        <a href="privacy">Privacy Policy</a>
+        <a href="terms">Terms of Use</a>
+        <a href="mailto:avclock@protonmail.com">Contact</a>
+      </div>
+    </div>
+    <p class="footer-note">AvClock is for reference only, not for navigation, pilotage, or flight planning. Data and weather may be inaccurate or delayed; always confirm with official sources before any aviation decision.</p>
+  </div>
+</footer>
+
+<script src="js/nav.js" defer></script>
+<script src="js/airport-clock.js" defer></script>
+<script src="js/track.js" defer></script>
+</body>
+</html>
