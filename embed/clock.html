@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Airport clock by AvClock</title>
+<style>
+/* Shown inside other people's pages by the code from /airport-clock.
+   No tracking script on purpose: their visitors never agreed to one. */
+:root { color-scheme: dark; --bg: #12161d; --line: rgba(236,239,244,.12); --ink: #eceff4; --mute: #98a2b5; --amber: #ffb020; }
+:root[data-look="light"] { color-scheme: light; --bg: #fff; --line: #dfe3ea; --ink: #12161d; --mute: #5a6374; --amber: #8a5600; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; font: 15px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: transparent; color: var(--ink); }
+main { min-height: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; }
+ul { list-style: none; margin: 0; padding: 0; flex: 1; }
+li { display: flex; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+b { font: 700 15px ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--amber); min-width: 3.2em; }
+time { font: 600 21px ui-monospace, "SF Mono", Menlo, Consolas, monospace; white-space: nowrap; }
+li span { margin-left: auto; color: var(--mute); font-size: 13px; text-align: right; }
+a { color: var(--mute); font-size: 13px; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+<ul id="rows"></ul>
+<a href="https://avclockapp.com/airport-time/" target="_blank" rel="noopener">Clock by AvClock</a>
+</main>
+<script src="../js/embed-clock.js"></script>
+</body>
+</html>

@@ -587,6 +587,8 @@ def page(a, f, all_airports, today):
 
       {changes_html}
 
+      <p>Run a website for this airport? <a href="../airport-clock?a={code}">Put this clock on your own page</a>, free.</p>
+
       <div class="callout">
         <p style="margin:0;">AvClock keeps {esc(code)} on your clock next to LOCAL and Zulu, with sunrise, sunset, weather, and airport details for any airport in the world. Free on iPhone, iPad, Mac, and Apple Watch.</p>
       </div>
@@ -754,6 +756,7 @@ def index_page(airports):
       <div class="callout" style="margin-top:28px;">
         <p style="margin:0;">Need an airport that isn't here? The homepage's <a href="../#try">Try any airport</a> covers more than 8,000, and AvClock keeps your own list on your iPhone, iPad, Mac, and Apple Watch for free.</p>
       </div>
+      <p>Have a website? <a href="../airport-clock">Put a free airport clock on your own page</a>.</p>
       <p class="disclaimer">Times come from your browser's clock and the international time zone database. AvClock is for reference only, not for navigation or flight planning.</p>
     </article>
   </div>
@@ -808,7 +811,7 @@ def check(airports):
         for href in re.findall(r'href="([^"#:]+)"', t):
             if href.startswith(("http", "mailto")):
                 continue
-            target = (p.parent / href).resolve()
+            target = (p.parent / href.split("?")[0]).resolve()
             if not (target.exists() or target.with_suffix(".html").exists() or (target / "index.html").exists()):
                 errors.append(f"{p.name}: broken link {href}")
     return errors

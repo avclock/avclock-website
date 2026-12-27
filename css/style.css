@@ -1288,3 +1288,14 @@ p a:not([class]), li a:not([class]) { text-decoration: underline; text-underline
 .ov-custom label { display: flex; flex-direction: column; gap: 4px; font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-2); }
 .v2-card-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 26px; align-items: center; }
 @media (max-width: 760px) { .v2-card-body { grid-template-columns: 1fr; gap: 6px; } }
+
+/* ============ Airport clock for other websites (/airport-clock) ============ */
+.ec-tool .try-search { position: relative; }
+.ec-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; padding: 0; }
+.ec-chips button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--hairline-strong); background: var(--panel-2); color: var(--paper); font: 700 14px var(--mono); cursor: pointer; }
+.ec-opts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 14px; }
+.ec-opts label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; }
+.ec-opts input { width: 18px; height: 18px; accent-color: var(--beacon); }
+.ec-view { margin-bottom: 18px; }
+#ec-code { display: block; width: 100%; margin: 8px 0 14px; padding: 12px; border-radius: var(--radius); border: 1px solid var(--hairline-strong); background: var(--ink); color: var(--paper); font: 13px/1.5 var(--mono); resize: vertical; }
+.ec-tool button.store-badge { cursor: pointer; font-family: var(--sans); }
