@@ -1221,7 +1221,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Specific distances unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-27"
   },
   {
     "slug": "fuel-farm-labels-markings",
