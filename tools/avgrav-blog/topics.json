@@ -1251,7 +1251,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Specific wind limits unless verified.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-29"
   },
   {
     "slug": "after-hours-callouts",
