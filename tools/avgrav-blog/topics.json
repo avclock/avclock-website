@@ -1264,7 +1264,8 @@
     "facts": [],
     "avgrav": "Readings saved with the time, even at 2 a.m.",
     "avoid": "Call-out fees or pricing.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-30"
   },
   {
     "slug": "first-departure-of-the-day",
