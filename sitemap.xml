@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://avclockapp.com/avgrav-blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
   <url>
     <loc>https://avclockapp.com/avgrav-blog/after-hours-callouts</loc>
     <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avclockapp.com/avgrav-blog/gravity-reading-out-of-range</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

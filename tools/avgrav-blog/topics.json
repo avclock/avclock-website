@@ -1292,7 +1292,8 @@
     ],
     "avgrav": "The result colored against the typical range for the fuel picked, and the saved reading.",
     "avoid": "Telling readers a reading is acceptable; defer to their QC program.",
-    "status": "todo"
+    "status": "published",
+    "published": "2026-12-31"
   },
   {
     "slug": "fire-extinguisher-checks",
