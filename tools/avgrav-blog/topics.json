@@ -1307,7 +1307,8 @@
     ],
     "avgrav": "Light: a short note on AvGrav for the fuel side of the line.",
     "avoid": "Teaching firefighting technique.",
-    "status": "todo"
+    "status": "published",
+    "published": "2027-01-01"
   },
   {
     "slug": "front-desk-phone",
