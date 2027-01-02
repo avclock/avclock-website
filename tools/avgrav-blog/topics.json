@@ -1320,7 +1320,8 @@
     "facts": [],
     "avgrav": "Getting fuel quantities and units right from the first call.",
     "avoid": "Scripts that sound canned.",
-    "status": "todo"
+    "status": "published",
+    "published": "2027-01-02"
   },
   {
     "slug": "fuel-sample-disposal",
